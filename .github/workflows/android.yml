@@ -29,6 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - run: git apply *.patch
 
       - uses: ./.github/actions/rust
         with:
@@ -86,7 +87,6 @@ jobs:
           fi
 
       - uses: actions/upload-artifact@v4
-              - run: git apply *.patch
         with:
           name: rustudio-android-${{ inputs.abi }}
           path: target/android/rustudio-*-${{ inputs.abi }}.apk

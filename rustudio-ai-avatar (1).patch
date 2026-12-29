@@ -1,0 +1,2841 @@
+diff --git a/CREDITS.md b/CREDITS.md
+index 6b302bd..41bd5ae 100644
+--- a/CREDITS.md
++++ b/CREDITS.md
+@@ -103,6 +103,7 @@ with no effect files, and is not affiliated with or endorsed by ReShade.
+ | What | Licence | Used for |
+ |---|---|---|
+ | [Tabler Icons](https://tabler.io/icons) 3.50.0 (`app/assets/tabler/`: `tabler-icons.ttf`, `tabler-icons-filled.ttf`, the name → code point lists made from its CSS, and its `LICENSE`), © 2020-2026 Paweł Kuna | MIT | every ribbon, menu, top-row and class icon (src/ti.rs, src/class_icons.rs); no Roblox icon is copied |
++| [Monocraft](https://github.com/IdreesInc/Monocraft) (`assets/monocraft/MonocraftVI.ttf`, modified: Vietnamese letters added by `tools/make-vi-font.py`), © 2022 Idrees Hassan | OFL-1.1 | the editor's text font |
+ 
+ ## Vendored and patched crates
+ 
+diff --git a/README.md b/README.md
+index 5c5f7da..7d8239d 100644
+--- a/README.md
++++ b/README.md
+@@ -23,6 +23,8 @@ and GUIs, without Wine.
+ 
+ ![The rustudio home screen](docs/images/home.png)
+ 
++> **Modified version (2026-12-29):** this is **Lightstudio**, based on rustudio. It is renamed, and adds an AI avatar and "AI view" for MCP agents, and an open Minecraft-style editor font (Monocraft, OFL-1.1) with Vietnamese letters.
++
+ > This project is still early, so please please help!! Contributions are super welcome. Come hang out, ask for help or report bugs on the [Discord](https://discord.gg/pdVZpADpWr), or support development on [Ko-fi](https://ko-fi.com/beebit).
+ 
+ ## Features
+diff --git a/assets/monocraft/LICENSE b/assets/monocraft/LICENSE
+new file mode 100644
+index 0000000..801ddb9
+--- /dev/null
++++ b/assets/monocraft/LICENSE
+@@ -0,0 +1,93 @@
++Copyright (c) 2022, Idrees Hassan (https://github.com/IdreesInc/Monocraft)
++
++This Font Software is licensed under the SIL Open Font License, Version 1.1.
++This license is copied below, and is also available with a FAQ at:
++http://scripts.sil.org/OFL
++
++
++-----------------------------------------------------------
++SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
++-----------------------------------------------------------
++
++PREAMBLE
++The goals of the Open Font License (OFL) are to stimulate worldwide
++development of collaborative font projects, to support the font creation
++efforts of academic and linguistic communities, and to provide a free and
++open framework in which fonts may be shared and improved in partnership
++with others.
++
++The OFL allows the licensed fonts to be used, studied, modified and
++redistributed freely as long as they are not sold by themselves. The
++fonts, including any derivative works, can be bundled, embedded,
++redistributed and/or sold with any software provided that any reserved
++names are not used by derivative works. The fonts and derivatives,
++however, cannot be released under any other type of license. The
++requirement for fonts to remain under this license does not apply
++to any document created using the fonts or their derivatives.
++
++DEFINITIONS
++"Font Software" refers to the set of files released by the Copyright
++Holder(s) under this license and clearly marked as such. This may
++include source files, build scripts and documentation.
++
++"Reserved Font Name" refers to any names specified as such after the
++copyright statement(s).
++
++"Original Version" refers to the collection of Font Software components as
++distributed by the Copyright Holder(s).
++
++"Modified Version" refers to any derivative made by adding to, deleting,
++or substituting -- in part or in whole -- any of the components of the
++Original Version, by changing formats or by porting the Font Software to a
++new environment.
++
++"Author" refers to any designer, engineer, programmer, technical
++writer or other person who contributed to the Font Software.
++
++PERMISSION & CONDITIONS
++Permission is hereby granted, free of charge, to any person obtaining
++a copy of the Font Software, to use, study, copy, merge, embed, modify,
++redistribute, and sell modified and unmodified copies of the Font
++Software, subject to the following conditions:
++
++1) Neither the Font Software nor any of its individual components,
++in Original or Modified Versions, may be sold by itself.
++
++2) Original or Modified Versions of the Font Software may be bundled,
++redistributed and/or sold with any software, provided that each copy
++contains the above copyright notice and this license. These can be
++included either as stand-alone text files, human-readable headers or
++in the appropriate machine-readable metadata fields within text or
++binary files as long as those fields can be easily viewed by the user.
++
++3) No Modified Version of the Font Software may use the Reserved Font
++Name(s) unless explicit written permission is granted by the corresponding
++Copyright Holder. This restriction only applies to the primary font name as
++presented to the users.
++
++4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
++Software shall not be used to promote, endorse or advertise any
++Modified Version, except to acknowledge the contribution(s) of the
++Copyright Holder(s) and the Author(s) or with their explicit written
++permission.
++
++5) The Font Software, modified or unmodified, in part or in whole,
++must be distributed entirely under this license, and must not be
++distributed under any other license. The requirement for fonts to
++remain under this license does not apply to any document created
++using the Font Software.
++
++TERMINATION
++This license becomes null and void if any of the above conditions are
++not met.
++
++DISCLAIMER
++THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
++EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
++MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
++OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
++COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
++INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
++DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
++FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
++OTHER DEALINGS IN THE FONT SOFTWARE.
+diff --git a/assets/monocraft/MonocraftVI.ttf b/assets/monocraft/MonocraftVI.ttf
+new file mode 100644
+index 0000000000000000000000000000000000000000..7c7c01347479a85c43efb34936a672e5b4d4193c
+GIT binary patch
+literal 170448
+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
+G-2V@&i@3i4
+
+literal 0
+HcmV?d00001
+
+diff --git a/crates/rustudio-account/src/web.rs b/crates/rustudio-account/src/web.rs
+index 3d48afe..dd72d32 100644
+--- a/crates/rustudio-account/src/web.rs
++++ b/crates/rustudio-account/src/web.rs
+@@ -2642,7 +2642,7 @@ pub mod cloud {
+             };
+             if bytes.len() > WEB_SINGLE_PART_LIMIT {
+                 return Err(Error(format!(
+-                    "Place Publishing: the place is {:.1} MB; browser publishing currently supports places up to 50 MB (use desktop Rustudio for larger places)",
++                    "Place Publishing: the place is {:.1} MB; browser publishing currently supports places up to 50 MB (use desktop Lightstudio for larger places)",
+                     bytes.len() as f64 / 1_048_576.0
+                 )));
+             }
+diff --git a/crates/rustudio-android/src/lib.rs b/crates/rustudio-android/src/lib.rs
+index e138018..1e78683 100644
+--- a/crates/rustudio-android/src/lib.rs
++++ b/crates/rustudio-android/src/lib.rs
+@@ -74,24 +74,24 @@ pub fn android_main(app: AndroidApp) {
+ 
+     log::info!(
+         target: "rustudio::android",
+-        "Starting Rustudio Android (sid={}, test_loop={})",
++        "Starting Lightstudio Android (sid={}, test_loop={})",
+         rustudio_core::android_telemetry::session_id(),
+         rustudio_core::android_ffi::is_test_loop(),
+     );
+ 
+     match rustudio::run_android(app) {
+         Ok(()) => {
+-            log::info!(target: "rustudio::android", "Rustudio Android exited cleanly");
++            log::info!(target: "rustudio::android", "Lightstudio Android exited cleanly");
+             rustudio_core::android_telemetry::flush_now();
+         }
+         Err(error) => {
+-            log::error!(target: "rustudio::android", "Rustudio Android startup or event loop failed: {error}");
++            log::error!(target: "rustudio::android", "Lightstudio Android startup or event loop failed: {error}");
+             rustudio_core::android_telemetry::flush_now();
+-            let mut body = format!("Rustudio could not start:\n\n{error}");
++            let mut body = format!("Lightstudio could not start:\n\n{error}");
+             if let Some(log_path) = rustudio_core::diagnostics::path() {
+                 body.push_str(&format!("\n\nDiagnostic log:\n{}", log_path.display()));
+             }
+-            rustudio_core::android_ffi::alert("Rustudio failed to start", &body);
++            rustudio_core::android_ffi::alert("Lightstudio failed to start", &body);
+         }
+     }
+ }
+diff --git a/crates/rustudio-core/src/diagnostics.rs b/crates/rustudio-core/src/diagnostics.rs
+index b3be7dc..d0443e8 100644
+--- a/crates/rustudio-core/src/diagnostics.rs
++++ b/crates/rustudio-core/src/diagnostics.rs
+@@ -229,7 +229,7 @@ fn write_android_logcat(level: ::log::Level, target: &str, text: &str) {
+     if let Ok(c_msg) = std::ffi::CString::new(msg.replace('\0', " ")) {
+         // SAFETY: both pointers are valid NUL-terminated C strings.
+         unsafe {
+-            __android_log_write(prio, c"Rustudio".as_ptr(), c_msg.as_ptr());
++            __android_log_write(prio, c"Lightstudio".as_ptr(), c_msg.as_ptr());
+         }
+     }
+ }
+diff --git a/crates/rustudio-core/src/local_assets.rs b/crates/rustudio-core/src/local_assets.rs
+index 9650e9b..376e9ad 100644
+--- a/crates/rustudio-core/src/local_assets.rs
++++ b/crates/rustudio-core/src/local_assets.rs
+@@ -1059,7 +1059,7 @@ impl Upload {
+         AssetUploadRequest {
+             asset_type: if self.native_mesh.is_some() { "Mesh" } else { self.kind.api_name() },
+             display_name: name,
+-            description: "Imported through Rustudio",
++            description: "Imported through Lightstudio",
+             group_id,
+             asset_id: None,
+             expected_price: Some(0),
+diff --git a/crates/rustudio-core/src/mobile_layout.rs b/crates/rustudio-core/src/mobile_layout.rs
+index a0eb78e..1cfde20 100644
+--- a/crates/rustudio-core/src/mobile_layout.rs
++++ b/crates/rustudio-core/src/mobile_layout.rs
+@@ -816,7 +816,7 @@ impl MobileLayoutConfig {
+         Self {
+             version: SCHEMA_VERSION,
+             name: "Default (Ergonomic)".into(),
+-            author: "Rustudio".into(),
++            author: "Lightstudio".into(),
+             haptics_enabled: true,
+             double_tap_focus: true,
+             long_press_menu: true,
+diff --git a/crates/rustudio-core/src/rustudio_settings.rs b/crates/rustudio-core/src/rustudio_settings.rs
+index 3402401..2145848 100644
+--- a/crates/rustudio-core/src/rustudio_settings.rs
++++ b/crates/rustudio-core/src/rustudio_settings.rs
+@@ -432,7 +432,7 @@ pub const OPTS: &[Opt] = &[
+         key: "keep_mouse_in_app",
+         cat: "Interface",
+         label: "Keep mouse in app",
+-        desc: "Keep a connected mouse inside Rustudio while editing and playing. Touch the screen to release it. Move the mouse to resume.",
++        desc: "Keep a connected mouse inside Lightstudio while editing and playing. Touch the screen to release it. Move the mouse to resume.",
+         env: "RUSTUDIO_KEEP_MOUSE_IN_APP",
+         kind: OptKind::Bool,
+     },
+diff --git a/crates/rustudio-engine/src/ti.rs b/crates/rustudio-engine/src/ti.rs
+index c537533..ad1ec91 100644
+--- a/crates/rustudio-engine/src/ti.rs
++++ b/crates/rustudio-engine/src/ti.rs
+@@ -574,6 +574,8 @@ pub fn build_font_definitions(overrides: &FontPackOverrides) -> egui::FontDefini
+         }
+     }
+ 
++    rustudio_fonts::prefer_pixel_font(&mut defs);
++
+     // 2. Addon Font Pack overrides prepended at index 0 so Builder Sans / Builder Mono
+     //    and egui defaults remain in the fallback chain (never turning missing glyphs into tofu).
+     let mut prepend_font = |key: &str, bytes: &Option<Vec<u8>>, family: FontFamily| {
+diff --git a/crates/rustudio-fonts/src/lib.rs b/crates/rustudio-fonts/src/lib.rs
+index 802c985..4a9be00 100644
+--- a/crates/rustudio-fonts/src/lib.rs
++++ b/crates/rustudio-fonts/src/lib.rs
+@@ -11,6 +11,20 @@ use epaint::FontFamily;
+ 
+ pub const OUTLINE: &[u8] = include_bytes!("../../../assets/tabler/tabler-icons.ttf");
+ pub const FILLED: &[u8] = include_bytes!("../../../assets/tabler/tabler-icons-filled.ttf");
++/// Monocraft (OFL-1.1) with Vietnamese letters added by tools/make-vi-font.py.
++pub const PIXEL: &[u8] = include_bytes!("../../../assets/monocraft/MonocraftVI.ttf");
++
++/// Puts the pixel font ahead of every editor text family `defs` has.
++pub fn prefer_pixel_font(defs: &mut FontDefinitions) {
++    defs.font_data.insert("pixel".into(), Arc::new(FontData::from_static(PIXEL)));
++    let names = ["bold", "medium", "mono-bold"].map(|n| FontFamily::Name(n.into()));
++    for family in [FontFamily::Proportional, FontFamily::Monospace].iter().chain(&names) {
++        if let Some(list) = defs.families.get_mut(family) {
++            list.retain(|k| k != "pixel");
++            list.insert(0, "pixel".into());
++        }
++    }
++}
+ 
+ fn table(text: &'static str) -> HashMap<&'static str, char> {
+     text.lines()
+@@ -73,5 +87,6 @@ pub fn bundled_fonts() -> FontDefinitions {
+         FontFamily::Name("addon-icon-filled".into()),
+         vec!["tabler-filled".into()],
+     );
++    prefer_pixel_font(&mut defs);
+     defs
+ }
+diff --git a/crates/rustudio-fonts/tests/ui_glyphs.rs b/crates/rustudio-fonts/tests/ui_glyphs.rs
+index cab4f3a..2903ef4 100644
+--- a/crates/rustudio-fonts/tests/ui_glyphs.rs
++++ b/crates/rustudio-fonts/tests/ui_glyphs.rs
+@@ -140,3 +140,15 @@ fn ui_literals_use_bundled_glyphs() {
+         missing.join("\n")
+     );
+ }
++
++#[test]
++fn pixel_font_leads_and_writes_vietnamese() {
++    let defs = rustudio_fonts::bundled_fonts();
++    for family in [epaint::FontFamily::Proportional, epaint::FontFamily::Monospace] {
++        assert_eq!(defs.families[&family][0], "pixel");
++    }
++    let map = skrifa::FontRef::new(rustudio_fonts::PIXEL).unwrap().charmap();
++    for c in "ăâđêôơưĐƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ".chars() {
++        assert!(map.map(c).is_some(), "{c}");
++    }
++}
+diff --git a/crates/rustudio-ios/src/lib.rs b/crates/rustudio-ios/src/lib.rs
+index a91a815..661387b 100644
+--- a/crates/rustudio-ios/src/lib.rs
++++ b/crates/rustudio-ios/src/lib.rs
+@@ -24,23 +24,23 @@ pub extern "C" fn rustudio_ios_main() -> c_int {
+     rustudio_core::thermal::init();
+     log::info!(
+         target: "rustudio::ios",
+-        "Starting Rustudio iOS (sid={})",
++        "Starting Lightstudio iOS (sid={})",
+         rustudio_core::android_telemetry::session_id(),
+     );
+     match rustudio::run() {
+         Ok(()) => {
+-            log::info!(target: "rustudio::ios", "Rustudio iOS exited cleanly");
++            log::info!(target: "rustudio::ios", "Lightstudio iOS exited cleanly");
+             rustudio_core::android_telemetry::flush_now();
+             0
+         }
+         Err(error) => {
+-            log::error!(target: "rustudio::ios", "Rustudio iOS startup or event loop failed: {error}");
++            log::error!(target: "rustudio::ios", "Lightstudio iOS startup or event loop failed: {error}");
+             rustudio_core::android_telemetry::flush_now();
+-            let mut body = format!("Rustudio could not start:\n\n{error}");
++            let mut body = format!("Lightstudio could not start:\n\n{error}");
+             if let Some(log_path) = rustudio_core::diagnostics::path() {
+                 body.push_str(&format!("\n\nDiagnostic log:\n{}", log_path.display()));
+             }
+-            rustudio_core::ios_ffi::alert("Rustudio failed to start", &body);
++            rustudio_core::ios_ffi::alert("Lightstudio failed to start", &body);
+             1
+         }
+     }
+diff --git a/crates/rustudio-player/src/play_link.rs b/crates/rustudio-player/src/play_link.rs
+index ba9c17d..c6c7329 100644
+--- a/crates/rustudio-player/src/play_link.rs
++++ b/crates/rustudio-player/src/play_link.rs
+@@ -835,9 +835,9 @@ async fn rejection(conn: &quinn::Connection) -> String {
+         quinn::ConnectionError::ApplicationClosed(close) => close.error_code.into_inner(),
+         e => return format!("connection lost while joining: {e}"),
+     };
+-    const SAME_VERSION: &str = "use the same version of Rustudio on both computers";
++    const SAME_VERSION: &str = "use the same version of Lightstudio on both computers";
+     match u32::try_from(code) {
+-        Ok(CLOSE_WRONG_VERSION) => format!("the host runs a different version of Rustudio: {SAME_VERSION}"),
++        Ok(CLOSE_WRONG_VERSION) => format!("the host runs a different version of Lightstudio: {SAME_VERSION}"),
+         Ok(CLOSE_AUTH_FAILED) => {
+             format!("the host turned this player away, probably because it runs a different version: {SAME_VERSION}")
+         }
+@@ -1701,7 +1701,7 @@ mod tests {
+         for magic in [*b"RPL2", *b"RPL3", *b"RPL4", *b"RPL5", *b"RPL9"] {
+             let err = Link::connect_speaking(magic, listener.addr(), &listener.invite(), Duration::from_secs(5));
+             let err = err.unwrap_err();
+-            assert!(err.contains("the host runs a different version of Rustudio"), "{err}");
++            assert!(err.contains("the host runs a different version of Lightstudio"), "{err}");
+             assert!(listener.take_wrong_version());
+             assert!(!listener.take_wrong_version(), "told once");
+         }
+diff --git a/crates/rustudio-player/src/play_network.rs b/crates/rustudio-player/src/play_network.rs
+index 1bc9b3a..361ac12 100644
+--- a/crates/rustudio-player/src/play_network.rs
++++ b/crates/rustudio-player/src/play_network.rs
+@@ -1385,7 +1385,7 @@ impl Network {
+         }
+         if wrong_version {
+             game.warn(
+-                "A player could not join: their Rustudio is a different version from this one. \
++                "A player could not join: their Lightstudio is a different version from this one. \
+                  Use the same version on both computers.",
+             );
+         }
+diff --git a/crates/rustudio-render/src/gpu_health.rs b/crates/rustudio-render/src/gpu_health.rs
+index 130be9f..a6b1ef1 100644
+--- a/crates/rustudio-render/src/gpu_health.rs
++++ b/crates/rustudio-render/src/gpu_health.rs
+@@ -256,11 +256,11 @@ fn format_device_lost_panic(why: &str, last_error: Option<&str>) -> String {
+     }
+     #[cfg(target_os = "android")]
+     {
+-        format!("{why}{context}. Restart Rustudio. If this continues, switch Graphics Mode between Vulkan and OpenGL.")
++        format!("{why}{context}. Restart Lightstudio. If this continues, switch Graphics Mode between Vulkan and OpenGL.")
+     }
+     #[cfg(target_os = "ios")]
+     {
+-        format!("{why}{context}. Restart Rustudio.")
++        format!("{why}{context}. Restart Lightstudio.")
+     }
+     #[cfg(not(any(target_arch = "wasm32", target_os = "android", target_os = "ios")))]
+     {
+diff --git a/crates/rustudio-web/src/lib.rs b/crates/rustudio-web/src/lib.rs
+index 1cf9e23..c2f9f28 100644
+--- a/crates/rustudio-web/src/lib.rs
++++ b/crates/rustudio-web/src/lib.rs
+@@ -68,7 +68,7 @@ impl eframe::App for WebShellApp {
+             .show(ui, |ui| {
+                 ui.horizontal_centered(|ui| {
+                     ui.label(
+-                        RichText::new("Rustudio Web")
++                        RichText::new("Lightstudio Web")
+                             .strong()
+                             .size(14.5)
+                             .color(Color32::from_rgb(235, 238, 244)),
+diff --git a/crates/rustudio-web/src/main.rs b/crates/rustudio-web/src/main.rs
+index c836538..01924cc 100644
+--- a/crates/rustudio-web/src/main.rs
++++ b/crates/rustudio-web/src/main.rs
+@@ -156,7 +156,7 @@ fn main() {
+                         ""
+                     };
+                     overlay.set_inner_html(&format!(
+-                        "<div class=\"error-box\"><h2>Rustudio Web encountered an error</h2><pre></pre>{actions_html}</div>"
++                        "<div class=\"error-box\"><h2>Lightstudio Web encountered an error</h2><pre></pre>{actions_html}</div>"
+                     ));
+                     if let Some(pre) = overlay.query_selector("pre").ok().flatten() {
+                         pre.set_text_content(Some(&msg));
+@@ -599,7 +599,7 @@ fn main() {
+                     .map(|w| w.is_secure_context())
+                     .unwrap_or(false);
+                 log::error!(
+-                    "Failed to start Rustudio Web (secureContext={secure}, navigator.gpu={webgpu_present}, webgl2={webgl2_ok}): {err:?}"
++                    "Failed to start Lightstudio Web (secureContext={secure}, navigator.gpu={webgpu_present}, webgl2={webgl2_ok}): {err:?}"
+                 );
+                 if let Some(loading) = document.get_element_by_id("loading_overlay") {
+                     let hint = if !webgl2_ok && !webgpu_present {
+@@ -621,7 +621,7 @@ fn main() {
+                     };
+                     loading.set_inner_html(&format!(
+                         "<div class=\"error-box\">\
+-                           <h2>Failed to start Rustudio Web</h2>\
++                           <h2>Failed to start Lightstudio Web</h2>\
+                            {hint}\
+                            <p style=\"font-size:12px;opacity:.85\">Diagnostics: secureContext={secure}, navigator.gpu={webgpu_present}, webgl2={webgl2_ok}, ios={is_ios_boot}</p>\
+                            <pre></pre>\
+@@ -645,12 +645,12 @@ fn main() {
+ fn main() -> eframe::Result<()> {
+     let options = eframe::NativeOptions {
+         viewport: egui::ViewportBuilder::default()
+-            .with_title("Rustudio Web (Native Preview)")
++            .with_title("Lightstudio Web (Native Preview)")
+             .with_inner_size([1280.0, 800.0]),
+         ..Default::default()
+     };
+     eframe::run_native(
+-        "Rustudio Web",
++        "Lightstudio Web",
+         options,
+         Box::new(|cc| Ok(Box::new(rustudio_web::WebShellApp::new(cc)))),
+     )
+diff --git a/docs/superpowers/plans/2026-12-29-ai-avatar.md b/docs/superpowers/plans/2026-12-29-ai-avatar.md
+new file mode 100644
+index 0000000..d719bba
+--- /dev/null
++++ b/docs/superpowers/plans/2026-12-29-ai-avatar.md
+@@ -0,0 +1,7 @@
++# AI Avatar Implementation Plan
++
++**Spec:** docs/superpowers/specs/2026-12-29-ai-avatar-design.md
++
++1. Font: tools/make-vi-font.py, `rustudio_fonts::prefer_pixel_font`; test in ui_glyphs.rs.
++2. Avatar: src/mcp/avatar.rs, hooks in `mcp_run` and `viewport_ui`; test `ai_view_looks_at_what_the_call_named`.
++3. Verify: tests, then a screenshot of a running window driven over MCP.
+diff --git a/docs/superpowers/specs/2026-12-29-ai-avatar-design.md b/docs/superpowers/specs/2026-12-29-ai-avatar-design.md
+new file mode 100644
+index 0000000..b0624fb
+--- /dev/null
++++ b/docs/superpowers/specs/2026-12-29-ai-avatar-design.md
+@@ -0,0 +1,16 @@
++# AI avatar, AI view, pixel font
++
++Approved by the user ("Ok") on 2026-12-29. Modified fork of rustudio (GPL-3.0).
++
++- Intent: watch an MCP agent work, and look through its eyes.
++- Editor text uses an open Minecraft-style pixel font, with Vietnamese.
++- A round avatar flies to what each MCP call names; in the corner otherwise.
++- A box lists the latest calls and their state.
++- A button switches between the person's camera and the AI's.
++- Added later: one avatar per AI (Claude, Gemini, ChatGPT, Grok, others),
++  spring motion, built-in Assistant calls (how AI runs on a phone), Android APK.
++- Non-goals: an AI cursor over menus.
++
++## Approaches
++- Avatar in the 3D view (picked): MCP calls change the document, not menus.
++- Cursor moving over the editor UI: would be pure theatre, more code.
+diff --git a/src/addons/theme_customizer.rs b/src/addons/theme_customizer.rs
+index 1ed5338..ab16d89 100644
+--- a/src/addons/theme_customizer.rs
++++ b/src/addons/theme_customizer.rs
+@@ -1400,7 +1400,7 @@ fn edit_finishes(ui: &mut egui::Ui, theme: &mut UiTheme) -> bool {
+         if crate::editor_chrome::system_caption_available() {
+             changed |= ui.checkbox(&mut chrome.native_frame, "Use system title bar").changed();
+         } else {
+-            ui.weak("Hyprland uses Rustudio’s built-in title bar.");
++            ui.weak("Hyprland uses Lightstudio’s built-in title bar.");
+         }
+     }
+     changed |= ui.checkbox(&mut chrome.cover_thumbnails, "Fill template thumbnails").changed();
+diff --git a/src/app.rs b/src/app.rs
+index 708793c..5c8318b 100644
+--- a/src/app.rs
++++ b/src/app.rs
+@@ -8934,12 +8934,12 @@ mod insert_gui_tests {
+         );
+         let ed = &mut app.ed;
+         ed.new_place();
+-        assert_eq!(ed.place_caption(""), "Baseplate - Rustudio");
++        assert_eq!(ed.place_caption(""), "Baseplate - Lightstudio");
+         let ws = ed.game.doc.workspace().unwrap();
+         ed.game.doc.insert(ws, InstanceBuilder::new("Part"));
+-        assert_eq!(ed.place_caption(""), "• Baseplate - Rustudio");
++        assert_eq!(ed.place_caption(""), "• Baseplate - Lightstudio");
+         ed.game.doc.mark_saved_at(ed.game.doc.place_revision);
+-        assert_eq!(ed.place_caption(""), "Baseplate - Rustudio");
++        assert_eq!(ed.place_caption(""), "Baseplate - Lightstudio");
+     }
+ 
+     #[test]
+diff --git a/src/asset_manager/reupload_animations.rs b/src/asset_manager/reupload_animations.rs
+index e0669ec..fdb791a 100644
+--- a/src/asset_manager/reupload_animations.rs
++++ b/src/asset_manager/reupload_animations.rs
+@@ -881,7 +881,7 @@ where
+     let uploaded = match api.upload_asset_ex(&AssetUploadRequest {
+         asset_type: "Animation",
+         display_name: &job.display_name,
+-        description: "Re-uploaded with Rustudio",
++        description: "Re-uploaded with Lightstudio",
+         group_id,
+         asset_id: None,
+         expected_price: None,
+@@ -1701,7 +1701,7 @@ impl Editor {
+                                                 .upload_asset_ex_async(&AssetUploadRequest {
+                                                     asset_type: "Animation",
+                                                     display_name: &job.display_name,
+-                                                    description: "Re-uploaded with Rustudio",
++                                                    description: "Re-uploaded with Lightstudio",
+                                                     group_id,
+                                                     asset_id: None,
+                                                     expected_price: None,
+diff --git a/src/assistant/byok.rs b/src/assistant/byok.rs
+index 3d03a63..7e51d56 100644
+--- a/src/assistant/byok.rs
++++ b/src/assistant/byok.rs
+@@ -740,10 +740,10 @@ pub fn build_byok_system_prompt(plan_mode: bool) -> String {
+     let mode_guidance = if plan_mode {
+         "You are currently in PLAN mode (read-only). Inspect the place thoroughly using read tools, ask clarifying questions with `ask_questions` if needed, and present a clear implementation plan using `finalize_plan` (and `update_plan`). Do not attempt mutating actions."
+     } else {
+-        "You are in AGENT mode with FULL Rustudio MCP tool access. You can inspect the DataModel, read/grep/edit scripts (`multi_edit` or `set_source`), create/modify/clone/move/delete instances (`create_instance`, `set_properties`, `clone_instance`, `move_instance`, `delete_instances`), run Luau in Edit/Server/Client (`run_luau`), start/stop Play & Run sessions (`play`, `stop`), move the camera (`set_camera`), capture viewport screenshots (`screenshot`), read Output logs (`read_output`), run live MicroProfiler captures (`capture_profile`), manage Team Create drafts, and (when signed in to Roblox) search/insert Creator Store assets (`search_asset`, `insert_asset`) as well as generate 3D assets directly with Roblox AI (`generate_procedural_model`, `generate_mesh`, `generate_material`, `generate_texture`)."
++        "You are in AGENT mode with FULL Lightstudio MCP tool access. You can inspect the DataModel, read/grep/edit scripts (`multi_edit` or `set_source`), create/modify/clone/move/delete instances (`create_instance`, `set_properties`, `clone_instance`, `move_instance`, `delete_instances`), run Luau in Edit/Server/Client (`run_luau`), start/stop Play & Run sessions (`play`, `stop`), move the camera (`set_camera`), capture viewport screenshots (`screenshot`), read Output logs (`read_output`), run live MicroProfiler captures (`capture_profile`), manage Team Create drafts, and (when signed in to Roblox) search/insert Creator Store assets (`search_asset`, `insert_asset`) as well as generate 3D assets directly with Roblox AI (`generate_procedural_model`, `generate_mesh`, `generate_material`, `generate_texture`)."
+     };
+     format!(
+-        "You are an expert Roblox game development AI assistant embedded inside Rustudio (a native Roblox Studio editor).\n\
++        "You are an expert Roblox game development AI assistant embedded inside Lightstudio (a native Roblox Studio editor).\n\
+          {mode_guidance}\n\n\
+          Guidelines:\n\
+          - Always inspect the place before making assumptions about existing instances or scripts.\n\
+diff --git a/src/assistant/mod.rs b/src/assistant/mod.rs
+index 9cbcd1b..f1f3f36 100644
+--- a/src/assistant/mod.rs
++++ b/src/assistant/mod.rs
+@@ -780,6 +780,11 @@ impl Default for Assistant {
+ }
+ 
+ impl Assistant {
++    /// No tool is running or queued.
++    pub(crate) fn tools_idle(&self) -> bool {
++        self.active_tool.is_none() && self.pending_turn_after_tools.is_none()
++    }
++
+     /// Refreshes the cached local skills list and disabled set from disk.
+     pub fn refresh_skills_cache(&mut self) {
+         self.skills_cache = skills::list();
+@@ -2959,6 +2964,12 @@ impl Editor {
+         name: &str,
+         input: &J,
+     ) {
++        // The AI's avatar goes by the model in use.
++        let byok = &self.assistant.byok;
++        let model = Some(byok.active_model()).filter(|m| *m != "auto").unwrap_or("");
++        let who = format!("{model} {}", byok.active_provider_label());
++        self.mcp.note_call(&who, name, input);
++        self.mcp.avatar.aim(&self.game.doc, &who, input);
+         match tools::execute_tool(self, ctx, name, input) {
+             tools::ToolExec::Done { content, is_error } => {
+                 if (name == "screen_capture" || name == "screenshot") && !is_error {
+@@ -3345,6 +3356,7 @@ impl Editor {
+         content: Vec<J>,
+         is_error: bool,
+     ) {
++        self.mcp.note_end(!is_error);
+         let (capped_content, _) = cap_tool_content_for_memory(content, MAX_TOOL_RESULT_CHARS);
+         let preview = summarize_tool_content(&capped_content);
+         if let Some(t) = self.assistant.threads.iter_mut().find(|t| t.id == thread_id) {
+diff --git a/src/assistant/tools.rs b/src/assistant/tools.rs
+index 4069099..1437ab5 100644
+--- a/src/assistant/tools.rs
++++ b/src/assistant/tools.rs
+@@ -541,7 +541,7 @@ pub(crate) fn execute_tool(ed: &mut Editor, ctx: &egui::Context, name: &str, arg
+                     },
+                 }
+             } else {
+-                ToolExec::err(format!("Unsupported tool '{other}' in Rustudio Assistant."))
++                ToolExec::err(format!("Unsupported tool '{other}' in Lightstudio Assistant."))
+             }
+         }
+     }
+diff --git a/src/autosave.rs b/src/autosave.rs
+index b6abd48..62fc22f 100644
+--- a/src/autosave.rs
++++ b/src/autosave.rs
+@@ -1374,11 +1374,11 @@ impl Editor {
+                                                 recover_disabled_tip: if entry.is_current_session {
+                                                     "This is the auto-save for the currently open place"
+                                                 } else {
+-                                                    "In use by another running Rustudio window"
++                                                    "In use by another running Lightstudio window"
+                                                 },
+                                                 delete_label: "Remove",
+                                                 delete_tip: if locked {
+-                                                    "In use by another running Rustudio window"
++                                                    "In use by another running Lightstudio window"
+                                                 } else {
+                                                     "Delete auto-save file"
+                                                 },
+diff --git a/src/bee_animate/ops.rs b/src/bee_animate/ops.rs
+index 793c4a4..e5523ac 100644
+--- a/src/bee_animate/ops.rs
++++ b/src/bee_animate/ops.rs
+@@ -1041,7 +1041,7 @@ pub fn generate_luau_modulescript(state: &EditorState) -> Result<String, String>
+     let dur = (data.metadata.end_tick as f32) / (TICK_FREQUENCY as f32);
+ 
+     let mut s = String::with_capacity(2048);
+-    s.push_str("-- Exported by Rustudio Clip Editor+\n");
++    s.push_str("-- Exported by Lightstudio Clip Editor+\n");
+     s.push_str("local Clip = {\n");
+     s.push_str(&format!("\tName = {name},\n"));
+     s.push_str(&format!("\tFrameRate = {fps},\n"));
+diff --git a/src/beta_features.rs b/src/beta_features.rs
+index 9b3d51b..f94e819 100644
+--- a/src/beta_features.rs
++++ b/src/beta_features.rs
+@@ -359,7 +359,7 @@ impl Dialog {
+             )
+             .on_hover_text(message);
+         } else if restart {
+-            label(ui, notice, "Restart Rustudio to apply these changes.");
++            label(ui, notice, "Restart Lightstudio to apply these changes.");
+         }
+         let mut button = |x, title, fill, color| {
+             let rect = Rect::from_min_size(pos2(x, bottom), vec2(98., 30.));
+diff --git a/src/cloud_ui.rs b/src/cloud_ui.rs
+index 4849e1a..6b7284e 100644
+--- a/src/cloud_ui.rs
++++ b/src/cloud_ui.rs
+@@ -5866,7 +5866,7 @@ impl Editor {
+                 );
+                 ui.add_space(6.0);
+                 ui.label(
+-                    "Joining a live Team Create session from Rustudio uses an unofficial implementation \
++                    "Joining a live Team Create session from Lightstudio uses an unofficial implementation \
+                      of Roblox's live replication protocol. Using it may risk account moderation or \
+                      unexpected sync issues compared to opening a local copy.",
+                 );
+diff --git a/src/debug_report.rs b/src/debug_report.rs
+index b584825..877ffe2 100644
+--- a/src/debug_report.rs
++++ b/src/debug_report.rs
+@@ -581,9 +581,9 @@ impl DebugReportDialog {
+         }
+         let count = self.unseen_crashes.len();
+         let label = if count == 1 {
+-            "Rustudio crashed in the previous session."
++            "Lightstudio crashed in the previous session."
+         } else {
+-            "Rustudio crashed in a previous session."
++            "Lightstudio crashed in a previous session."
+         };
+         egui::Area::new(egui::Id::new("rustudio_crash_notice"))
+             .anchor(Align2::RIGHT_TOP, Vec2::new(-12.0, 56.0))
+@@ -927,7 +927,7 @@ impl DebugReportDialog {
+                         core_log::generate_report_id(&self.tag)
+                     };
+                     let payload = build_desktop_report(&sid, &self.note, output, crash_opt);
+-                    crate::android_bridge::share_text(&format!("Rustudio Debug Report ({sid})"), &payload);
++                    crate::android_bridge::share_text(&format!("Lightstudio Debug Report ({sid})"), &payload);
+                     copied_feedback = Some(format!("Opened share sheet ({} bytes)", payload.len()));
+                 }
+ 
+diff --git a/src/device_play/discovery.rs b/src/device_play/discovery.rs
+index 1864582..921a3f4 100644
+--- a/src/device_play/discovery.rs
++++ b/src/device_play/discovery.rs
+@@ -39,7 +39,7 @@ pub(super) struct Computer {
+ 
+ impl Computer {
+     pub fn display_name(&self) -> &str {
+-        let name = self.name.strip_prefix("Rustudio - ").unwrap_or(&self.name);
++        let name = self.name.strip_prefix("Lightstudio - ").unwrap_or(&self.name);
+         name.strip_suffix(&format!(" ({})", self.addr.port()))
+             .unwrap_or(name)
+     }
+@@ -270,7 +270,7 @@ mod platform {
+             this.events = Some(this.daemon.browse(JOIN).map_err(|e| e.to_string())?);
+             let name = advertised_name();
+             let port = listener.addr().port();
+-            let label = format!("Rustudio - {name} ({port})");
++            let label = format!("Lightstudio - {name} ({port})");
+             let service = ServiceInfo::new(
+                 TYPE,
+                 &label,
+@@ -292,7 +292,7 @@ mod platform {
+             let tag = &invite[..invite.len().min(8)];
+             let service = ServiceInfo::new(
+                 JOIN,
+-                &format!("Rustudio-{port}-{tag}"),
++                &format!("Lightstudio-{port}-{tag}"),
+                 &format!("device-{port}-{tag}.local."),
+                 "",
+                 port,
+diff --git a/src/device_play/tests.rs b/src/device_play/tests.rs
+index 0de823d..250664b 100644
+--- a/src/device_play/tests.rs
++++ b/src/device_play/tests.rs
+@@ -256,7 +256,7 @@ fn peer_hello_sets_identity_and_place_title_syncs() {
+     g.show_start_page();
+     let listener = Listener::bind(([127, 0, 0, 1], 0).into()).unwrap();
+     let pc = Computer {
+-        name: "Rustudio - TestHost (12345)".into(),
++        name: "Lightstudio - TestHost (12345)".into(),
+         addr: listener.addr(),
+         addrs: vec![Ipv4Addr::LOCALHOST],
+         lobby: listener.invite(),
+diff --git a/src/device_play/ui.rs b/src/device_play/ui.rs
+index 258cf26..c4d1a31 100644
+--- a/src/device_play/ui.rs
++++ b/src/device_play/ui.rs
+@@ -490,7 +490,7 @@ impl DevicePlay {
+                         theme::accent().gamma_multiply(pulse),
+                     );
+                     ui.label(
+-                        RichText::new("Listening for nearby Rustudio hosts on LAN")
++                        RichText::new("Listening for nearby Lightstudio hosts on LAN")
+                             .size(12.5)
+                             .color(theme::text_dim()),
+                     );
+@@ -986,7 +986,7 @@ impl DevicePlay {
+                         });
+                     });
+                     for (idx, step) in [
+-                        "Open Rustudio on another device on the same Wi-Fi.",
++                        "Open Lightstudio on another device on the same Wi-Fi.",
+                         "Open Devices on the Start Page, choose Find computers, and pick this computer.",
+                     ]
+                     .into_iter()
+@@ -2178,13 +2178,13 @@ impl DevicePlay {
+         self.devices_refreshed_at = Some(Instant::now());
+         self.cached_devices = vec![
+             Computer {
+-                name: "Rustudio - Dev-Workstation (49152)".into(),
++                name: "Lightstudio - Dev-Workstation (49152)".into(),
+                 addr: ([192, 168, 1, 42], 49152).into(),
+                 addrs: vec![Ipv4Addr::new(192, 168, 1, 42)],
+                 lobby: "preview1".into(),
+             },
+             Computer {
+-                name: "Rustudio - MacBook-Pro (49153)".into(),
++                name: "Lightstudio - MacBook-Pro (49153)".into(),
+                 addr: ([192, 168, 1, 88], 49153).into(),
+                 addrs: vec![Ipv4Addr::new(192, 168, 1, 88)],
+                 lobby: "preview2".into(),
+diff --git a/src/device_sim/controller.rs b/src/device_sim/controller.rs
+index 81b684a..217ce66 100644
+--- a/src/device_sim/controller.rs
++++ b/src/device_sim/controller.rs
+@@ -139,7 +139,7 @@ pub fn panel(ui: &mut egui::Ui, sim: &DeviceSim) -> Vec<String> {
+     });
+     top.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+         ui.add_enabled(false, egui::Button::new("Edit mappings"))
+-            .on_disabled_hover_text("The key map is fixed in Rustudio");
++            .on_disabled_hover_text("The key map is fixed in Lightstudio");
+     });
+     let sep = full.min.y + 39.0;
+     ui.painter().hline(full.x_range(), sep, Stroke::new(1.0, theme::divider()));
+@@ -259,7 +259,7 @@ fn vr_section(ui: &mut egui::Ui, full: Rect, y: f32) {
+     let mut c = ui.new_child(egui::UiBuilder::new().max_rect(r).layout(egui::Layout::top_down(egui::Align::Min)));
+     c.disable();
+     c.add_space(6.0);
+-    c.label("VR controllers aren't simulated in Rustudio.");
++    c.label("VR controllers aren't simulated in Lightstudio.");
+     c.horizontal(|ui| {
+         ui.label("Move and rotate:");
+         ui.add(egui::RadioButton::new(false, ""));
+diff --git a/src/file_sync/ui.rs b/src/file_sync/ui.rs
+index 9e292f2..104260b 100644
+--- a/src/file_sync/ui.rs
++++ b/src/file_sync/ui.rs
+@@ -2682,7 +2682,7 @@ impl Editor {
+             toggle_setting(
+                 ui,
+                 "Open in External Editor",
+-                "Open synced scripts in your OS default editor instead of Rustudio",
++                "Open synced scripts in your OS default editor instead of Lightstudio",
+                 &mut s.open_in_editor,
+             );
+         });
+diff --git a/src/icons.rs b/src/icons.rs
+index e54ac20..edd9062 100644
+--- a/src/icons.rs
++++ b/src/icons.rs
+@@ -17,7 +17,7 @@ pub fn paint_menu_logo(p: &Painter, badge: Rect) {
+         rustudio_engine::theme::text()
+     };
+     paint_logo_texture(p, r, "rustudio-menu-logo", tint, || {
+-        let mut icon = image::load_from_memory(LOGO_PNG).expect("embedded Rustudio icon").to_rgba8();
++        let mut icon = image::load_from_memory(LOGO_PNG).expect("embedded Lightstudio icon").to_rgba8();
+         for pixel in icon.pixels_mut() {
+             let [r, g, b, a] = pixel.0;
+             let value = r.max(g).max(b);
+@@ -73,7 +73,7 @@ pub fn logo(ui: &mut egui::Ui, size: f32) {
+ pub fn logo_rgba(size: u32) -> Vec<u8> {
+     let bytes = if crate::christmas::is_active() { CHRISTMAS_LOGO_PNG } else { LOGO_PNG };
+     let image = image::load_from_memory(bytes)
+-        .expect("embedded Rustudio icon must be a valid PNG")
++        .expect("embedded Lightstudio icon must be a valid PNG")
+         .to_rgba8();
+     if image.width() == size && image.height() == size {
+         return image.into_raw();
+diff --git a/src/join_ui.rs b/src/join_ui.rs
+index 07d5ad5..82d3a90 100644
+--- a/src/join_ui.rs
++++ b/src/join_ui.rs
+@@ -436,11 +436,11 @@ mod tests {
+         ed.show_start_page();
+         ed.cloud.open_when_ready = Some((93294940618117, None, false));
+         ed.cloud.join = Some(JoinProgress::opening(93294940618117, None, false));
+-        assert_eq!(ed.place_caption(""), "Opening Place 93294940618117… - Rustudio");
++        assert_eq!(ed.place_caption(""), "Opening Place 93294940618117… - Lightstudio");
+ 
+         ed.cancel_join();
+         assert!(ed.cloud.open_when_ready.is_none());
+         assert!(ed.cloud.join.is_none());
+-        assert_eq!(ed.place_caption(""), "Rustudio");
++        assert_eq!(ed.place_caption(""), "Lightstudio");
+     }
+ }
+diff --git a/src/lib.rs b/src/lib.rs
+index a7f0619..c5308c2 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -211,7 +211,7 @@ usage: rustudio [FILE] [--demo] [--play] [--screenshot OUT.png] [--self-test OUT
+   --play-host IP:PORT --play-invite FILE
+                        host a private network Play session and create a new invite
+   --play-connect IP:PORT --play-invite FILE
+-                       join a trusted Rustudio host with its private invite
++                       join a trusted Lightstudio host with its private invite
+   --play-only          --no-ui --play
+   --playtest-only P    open place P straight into Play Solo in one window with
+                        only the game view (no editor UI); the run ends on Leave
+@@ -652,7 +652,7 @@ pub fn run() -> eframe::Result<()> {
+         std::env::consts::ARCH,
+     );
+     log::info!(
+-        "Rustudio {} ({}) on {}/{}",
++        "Lightstudio {} ({}) on {}/{}",
+         env!("CARGO_PKG_VERSION"),
+         option_env!("RUSTUDIO_GIT_SHA")
+             .or(option_env!("RUSTUDIO_GIT"))
+diff --git a/src/main.rs b/src/main.rs
+index c247d22..9c8fa8d 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -48,13 +48,13 @@ fn should_show_startup_dialog() -> bool {
+ }
+ 
+ fn show_startup_error(error: &eframe::Error) {
+-    let mut body = format!("Rustudio could not start:\n\n{error}");
++    let mut body = format!("Lightstudio could not start:\n\n{error}");
+     if let Some(log_path) = rustudio_core::diagnostics::path() {
+         body.push_str(&format!("\n\nDiagnostic log:\n{}", log_path.display()));
+     }
+     rfd::MessageDialog::new()
+         .set_level(rfd::MessageLevel::Error)
+-        .set_title("Rustudio failed to start")
++        .set_title("Lightstudio failed to start")
+         .set_description(&body)
+         .set_buttons(rfd::MessageButtons::Ok)
+         .show();
+@@ -65,9 +65,9 @@ fn main() -> eframe::Result<()> {
+     rustudio_core::profiler::set_build(option_env!("RUSTUDIO_GIT_SHA").unwrap_or(""));
+     let result = rustudio::run();
+     match &result {
+-        Ok(()) => log::info!("Rustudio exited"),
++        Ok(()) => log::info!("Lightstudio exited"),
+         Err(error) => {
+-            log::error!("Rustudio startup or event loop failed: {error}");
++            log::error!("Lightstudio startup or event loop failed: {error}");
+             if should_show_startup_dialog() {
+                 show_startup_error(error);
+             }
+diff --git a/src/mcp/avatar.rs b/src/mcp/avatar.rs
+new file mode 100644
+index 0000000..6e501ad
+--- /dev/null
++++ b/src/mcp/avatar.rs
+@@ -0,0 +1,301 @@
++//! The AIs' avatars: a round marker per AI that glides to what its calls
++//! touch, the list of their steps, and a view through the latest one's eyes.
++
++use egui::{Align2, Color32, FontId, Pos2, Rect, Stroke};
++use glam::Vec3;
++use rustudio_core::doc::{self, Document};
++use rustudio_engine::theme;
++use rustudio_render::camera::Camera;
++use serde_json::Value as J;
++
++/// Steps shown in the viewport.
++const STEPS: usize = 5;
++
++/// Spring stiffness of the glide: there in about a second.
++const OMEGA: f32 = 6.0;
++
++/// The name and colour an AI goes by, from its MCP client or model name.
++fn persona(client: &str) -> (String, Color32) {
++    const KNOWN: [(&str, Color32, &[&str]); 4] = [
++        ("Claude", Color32::from_rgb(217, 119, 87), &["claude", "anthropic"]),
++        ("Gemini", Color32::from_rgb(66, 133, 244), &["gemini", "google"]),
++        ("Grok", Color32::from_rgb(20, 20, 24), &["grok", "x-ai", "xai"]),
++        ("ChatGPT", Color32::from_rgb(16, 163, 127), &["gpt", "openai", "codex"]),
++    ];
++    let low = client.to_lowercase();
++    if let Some((name, color, _)) = KNOWN.iter().find(|k| k.2.iter().any(|w| low.contains(w))) {
++        return (name.to_string(), *color);
++    }
++    let name = client.split_whitespace().next().unwrap_or("AI").to_string();
++    let others = [(147, 90, 220), (214, 80, 140), (200, 150, 30), (60, 160, 190)];
++    let (r, g, b) = others[name.bytes().map(usize::from).sum::<usize>() % others.len()];
++    (name, Color32::from_rgb(r, g, b))
++}
++
++/// A critically damped spring: eases in and out, never overshoots from rest,
++/// and the same at any frame rate.
++fn glide(at: &mut Vec3, vel: &mut Vec3, goal: Vec3, dt: f32) -> bool {
++    let off = *at - goal;
++    let temp = (*vel + off * OMEGA) * dt;
++    let decay = (-OMEGA * dt).exp();
++    *vel = (*vel - temp * OMEGA) * decay;
++    *at = goal + (off + temp) * decay;
++    if at.distance_squared(goal) < 0.0004 && vel.length_squared() < 0.01 {
++        (*at, *vel) = (goal, Vec3::ZERO);
++        return false;
++    }
++    true
++}
++
++struct Bot {
++    name: String,
++    color: Color32,
++    /// Where it hovers, and the point it is turned toward.
++    goal: Vec3,
++    target: Vec3,
++    pos: Vec3,
++    look: Vec3,
++    pos_vel: Vec3,
++    look_vel: Vec3,
++}
++
++#[derive(Default)]
++pub(crate) struct Avatar {
++    bots: Vec<Bot>,
++    /// The bot of the latest call that named a place in the world.
++    active: usize,
++    /// The person is looking through that bot's eyes.
++    pub(crate) view: bool,
++}
++
++fn vec3(v: &J) -> Option<Vec3> {
++    let a = v.as_array()?;
++    let n = |i: usize| a.get(i).and_then(J::as_f64).map(|f| f as f32);
++    (a.len() == 3).then_some(())?;
++    Some(Vec3::new(n(0)?, n(1)?, n(2)?))
++}
++
++/// The centre and radius of an instance's parts.
++fn place_of(doc: &Document, path: &str) -> Option<(Vec3, f32)> {
++    let r = super::tree::resolve(doc, path).ok()?;
++    if let Some(xf) = doc::xform_of(doc, r) {
++        let size = doc::vec3_of(doc.prop(r, "Size")).unwrap_or(Vec3::splat(4.0));
++        return Some((xf.pos, size.length() * 0.5));
++    }
++    let (min, max) = crate::part_comments::subtree_part_bounds(doc, r)?;
++    Some(((min + max) * 0.5, (max - min).length() * 0.5))
++}
++
++impl Avatar {
++    /// Sends `client`'s avatar to what a call's arguments name; it stays put
++    /// when they name nothing with a position (read_output, a server script).
++    pub(crate) fn aim(&mut self, doc: &Document, client: &str, args: &J) {
++        let new = vec3(&args["point"]).map(|p| (p, 4.0));
++        let named = ["path", "target", "parent", "target_file", "file_path"]
++            .iter()
++            .filter_map(|k| args[*k].as_str())
++            .chain(args["paths"][0].as_str());
++        let Some((at, radius)) = new.or_else(|| named.into_iter().find_map(|p| place_of(doc, p)))
++        else {
++            return;
++        };
++        let radius = radius.min(100.0);
++        let (name, color) = persona(client);
++        let slot = self.bots.iter().position(|b| b.name == name);
++        // Side by side, so two AIs on one part don't hide each other.
++        let aside = slot.unwrap_or(self.bots.len()) as f32 * 4.0;
++        let goal = at + Vec3::new(aside, 3.0 + radius, 6.0 + radius * 1.5);
++        self.active = match slot {
++            Some(i) => i,
++            None => {
++                // It drops in from above.
++                let pos = goal + Vec3::Y * 6.0;
++                let (pos_vel, look_vel) = (Vec3::ZERO, Vec3::ZERO);
++                self.bots.push(Bot { name, color, goal, target: at, pos, look: at, pos_vel, look_vel });
++                self.bots.len() - 1
++            }
++        };
++        let bot = &mut self.bots[self.active];
++        (bot.goal, bot.target) = (goal, at);
++    }
++
++    /// Moves every avatar; true while any is still moving.
++    fn step(&mut self, dt: f32) -> bool {
++        self.bots.iter_mut().fold(false, |moving, b| {
++            let flying = glide(&mut b.pos, &mut b.pos_vel, b.goal, dt);
++            let turning = glide(&mut b.look, &mut b.look_vel, b.target, dt);
++            moving | flying | turning
++        })
++    }
++
++    /// `cam` moved to the active avatar, looking where it looks.
++    fn camera(&self, cam: &Camera) -> Option<Camera> {
++        let bot = self.bots.get(self.active)?;
++        let dir = (bot.look - bot.pos).try_normalize()?;
++        let mut c = cam.clone();
++        c.pos = bot.pos;
++        c.focus = bot.look;
++        c.pitch = dir.y.clamp(-1.0, 1.0).asin();
++        c.yaw = (-dir.x).atan2(-dir.z);
++        c.basis = None;
++        c.ortho = None;
++        c.view_transition = None;
++        Some(c)
++    }
++}
++
++/// Where a point shows, held inside the view's edges; None when behind.
++fn screen_of(cam: &Camera, rect: Rect, at: Vec3) -> Option<Pos2> {
++    let clip = cam.view_proj(rect) * at.extend(1.0);
++    if clip.w <= 0.0 {
++        return None;
++    }
++    let p = Pos2::new(
++        rect.center().x + clip.x / clip.w * rect.width() * 0.5,
++        rect.center().y - clip.y / clip.w * rect.height() * 0.5,
++    );
++    Some(rect.shrink(24.0).clamp(p))
++}
++
++impl crate::app::Editor {
++    /// Puts the AI's camera in for one frame of the edit view and returns the
++    /// person's, so saving, Play and tools only ever see theirs.
++    pub(crate) fn ai_view_begin(&mut self, ctx: &egui::Context) -> Option<Camera> {
++        // A stopped Assistant turn never reports its last tool.
++        if self.assistant.tools_idle() {
++            self.mcp.note_end(false);
++        }
++        let dt = ctx.input(|i| i.stable_dt).min(0.1);
++        if self.mcp.avatar.step(dt) {
++            ctx.request_repaint();
++        }
++        if !self.mcp.avatar.view || self.game.is_playing() {
++            return None;
++        }
++        let ai = self.mcp.avatar.camera(&self.game.cam)?;
++        Some(std::mem::replace(&mut self.game.cam, ai))
++    }
++
++    pub(crate) fn ai_view_end(&mut self, own: Option<Camera>) {
++        // Play started during this frame owns the camera now.
++        if let Some(own) = own.filter(|_| !self.game.is_playing()) {
++            self.game.cam = own;
++        }
++    }
++
++    /// The avatars in the world and the box of their latest steps.
++    pub(crate) fn draw_ai_avatar(&mut self, ui: &mut egui::Ui, rect: Rect) {
++        if self.mcp.activity.is_empty() {
++            return;
++        }
++        let avatar = &self.mcp.avatar;
++        let painter = ui.painter_at(rect);
++        let corner = rect.right_bottom() - egui::vec2(48.0, 64.0);
++        for (i, bot) in avatar.bots.iter().enumerate() {
++            // The one looked through waits in the corner.
++            let seen = (!(avatar.view && i == avatar.active))
++                .then(|| screen_of(&self.game.cam, rect, bot.pos))
++                .flatten();
++            if seen.is_none() && i != avatar.active {
++                continue;
++            }
++            let at = seen.unwrap_or(corner);
++            let last = self.mcp.activity.iter().find(|a| persona(&a.client).0 == bot.name);
++            if last.is_some_and(|a| a.ok.is_none()) {
++                let t = ui.input(|i| i.time) as f32;
++                painter.circle_stroke(at, 22.0 + (t * 6.0).sin() * 3.0, Stroke::new(2.0, bot.color));
++                ui.ctx().request_repaint();
++            }
++            painter.circle(at, 18.0, bot.color, Stroke::new(2.0, Color32::WHITE));
++            let initial: String = bot.name.chars().take(1).flat_map(char::to_uppercase).collect();
++            painter.text(at, Align2::CENTER_CENTER, initial, FontId::proportional(18.0), Color32::WHITE);
++            let tool = last.map_or("", |a| a.tool.as_str());
++            for (y, text) in [(30.0, bot.name.as_str()), (44.0, tool)] {
++                let at = at + egui::vec2(0.0, y);
++                painter.text(at, Align2::CENTER_CENTER, text, FontId::proportional(12.0), theme::text());
++            }
++        }
++
++        let watched = avatar.bots.get(avatar.active).map(|b| b.name.clone());
++        // A phone has room for less.
++        let steps = if rect.height() < 500.0 { 2 } else { STEPS };
++        egui::Area::new(ui.id().with("ai_steps"))
++            .pivot(Align2::LEFT_BOTTOM)
++            .fixed_pos(rect.left_bottom() + egui::vec2(8.0, -8.0))
++            .show(ui.ctx(), |ui| {
++                egui::Frame::popup(ui.style()).show(ui, |ui| {
++                    ui.style_mut().wrap_mode = Some(egui::TextWrapMode::Extend);
++                    ui.strong("AI đang làm");
++                    for a in self.mcp.activity.iter().take(steps).rev() {
++                        let state = match a.ok {
++                            None => "...",
++                            Some(true) => "xong",
++                            Some(false) => "lỗi",
++                        };
++                        ui.label(format!("{}: {} - {state}", persona(&a.client).0, a.tool));
++                    }
++                    let name = match (&watched, self.mcp.avatar.view) {
++                        (_, true) => "Góc nhìn của tôi".to_string(),
++                        (Some(n), false) => format!("Góc nhìn {n}"),
++                        (None, false) => "Góc nhìn AI".to_string(),
++                    };
++                    if ui.add_enabled(watched.is_some(), egui::Button::new(name)).clicked() {
++                        self.mcp.avatar.view = !self.mcp.avatar.view;
++                    }
++                });
++            });
++    }
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use serde_json::json;
++
++    #[test]
++    fn ai_view_looks_at_what_the_call_named() {
++        let doc = Document::new_place();
++        let mut a = Avatar::default();
++        assert!(a.camera(&Camera::default()).is_none());
++        a.aim(&doc, "claude-code", &json!({"code": "print(1)"}));
++        assert!(a.bots.is_empty());
++        a.aim(&doc, "claude-code", &json!({"point": [10.0, 2.0, -5.0]}));
++        let cam = a.camera(&Camera::default()).unwrap();
++        let want = (Vec3::new(10.0, 2.0, -5.0) - cam.pos).normalize();
++        assert!(cam.forward().distance(want) < 1e-4, "{}", cam.forward());
++        a.aim(&doc, "claude-code", &json!({"parent": "game.Nope"}));
++        assert_eq!(a.bots[0].target, Vec3::new(10.0, 2.0, -5.0));
++        a.aim(&doc, "gemini-cli", &json!({"point": [10.0, 2.0, -5.0]}));
++        assert_eq!((a.bots.len(), a.active), (2, 1));
++        assert_ne!(a.bots[0].goal, a.bots[1].goal);
++    }
++
++    #[test]
++    fn each_ai_goes_by_its_name() {
++        for (client, name) in [
++            ("claude-ai 1.0", "Claude"),
++            ("gemini-2.5-pro Gemini", "Gemini"),
++            ("codex-mcp-client", "ChatGPT"),
++            ("gpt-5 OpenAI", "ChatGPT"),
++            ("x-ai/grok-4 OpenRouter", "Grok"),
++            ("cursor 1.2", "cursor"),
++            ("", "AI"),
++        ] {
++            assert_eq!(persona(client).0, name, "{client}");
++        }
++    }
++
++    #[test]
++    fn glide_eases_in_and_stops_without_overshoot() {
++        let (mut at, mut vel) = (Vec3::ZERO, Vec3::ZERO);
++        let goal = Vec3::X * 10.0;
++        let mut steps = vec![0.0];
++        while glide(&mut at, &mut vel, goal, 1.0 / 60.0) {
++            assert!(at.x <= goal.x && at.x >= steps[steps.len() - 1]);
++            steps.push(at.x);
++            assert!(steps.len() < 300);
++        }
++        assert_eq!(at, goal);
++        assert!(steps[1] - steps[0] < steps[10] - steps[9], "starts gently");
++    }
++}
+diff --git a/src/mcp/bridge.rs b/src/mcp/bridge.rs
+index 2b4f395..a2ece99 100644
+--- a/src/mcp/bridge.rs
++++ b/src/mcp/bridge.rs
+@@ -138,8 +138,8 @@ impl Bridge {
+                 result(&id, json!({
+                     "protocolVersion": version,
+                     "capabilities": { "tools": { "listChanged": false } },
+-                    "serverInfo": { "name": "rustudio", "title": "Rustudio", "version": env!("CARGO_PKG_VERSION") },
+-                    "instructions": "Drives open Rustudio windows (a native Roblox Studio) live: the place tree, properties, scripts, Luau in edit / Play, Output, screenshots, MicroProfiler & Luau script profiling, Play / Stop, place files, asset uploading and Team Create. Calls go to one window: rustudio_windows lists them, rustudio_use_window picks one (else the only one, which the client then stays on). Paths are GetFullName paths. On a live Team Create place writes reach every collaborator; script edits sync automatically in Live Scripting mode or become drafts when Collaborative Editing is enabled (team_create_commit_drafts, then team_create_wait).",
++                    "serverInfo": { "name": "rustudio", "title": "Lightstudio", "version": env!("CARGO_PKG_VERSION") },
++                    "instructions": "Drives open Lightstudio windows (a native Roblox Studio) live: the place tree, properties, scripts, Luau in edit / Play, Output, screenshots, MicroProfiler & Luau script profiling, Play / Stop, place files, asset uploading and Team Create. Calls go to one window: rustudio_windows lists them, rustudio_use_window picks one (else the only one, which the client then stays on). Paths are GetFullName paths. On a live Team Create place writes reach every collaborator; script edits sync automatically in Live Scripting mode or become drafts when Collaborative Editing is enabled (team_create_commit_drafts, then team_create_wait).",
+                 }))
+             }
+             "ping" => result(&id, json!({})),
+diff --git a/src/mcp/exec.rs b/src/mcp/exec.rs
+index 832b415..65c0d9b 100644
+--- a/src/mcp/exec.rs
++++ b/src/mcp/exec.rs
+@@ -742,7 +742,7 @@ impl Editor {
+             None => {
+                 #[cfg(target_arch = "wasm32")]
+                 {
+-                    return Err("Edit-mode Luau eval isn't available in Rustudio Web yet. Use set_properties / set_source / create_instance in edit mode, or start play and pass target \"server\" or \"client\".".into());
++                    return Err("Edit-mode Luau eval isn't available in Lightstudio Web yet. Use set_properties / set_source / create_instance in edit mode, or start play and pass target \"server\" or \"client\".".into());
+                 }
+                 #[cfg(not(target_arch = "wasm32"))]
+                 {
+@@ -2241,7 +2241,7 @@ impl Editor {
+             Op::PixelInspect { uv, include_shader_probe, requested, start_seq } => {
+                 if self.app_suspended {
+                     return Some(ToolResult::error(
+-                        "inspect_pixel is unavailable while Rustudio is in the background",
++                        "inspect_pixel is unavailable while Lightstudio is in the background",
+                     ));
+                 }
+                 if !*requested {
+@@ -2288,12 +2288,12 @@ impl Editor {
+             #[cfg(not(target_arch = "wasm32"))]
+             Op::ShotPath { next, poses, dir, .. } => ToolResult::error(format!("shot_path ran out of time after {next} of {} frames (saved in {})", poses.len(), dir.display())),
+             Op::Shot { .. } => ToolResult::error(if self.app_suspended {
+-                "The screenshot didn't come back because Rustudio is in the background; bring Rustudio to the foreground and retry"
++                "The screenshot didn't come back because Lightstudio is in the background; bring Lightstudio to the foreground and retry"
+             } else {
+                 "The screenshot didn't come back"
+             }),
+             Op::Record(_) => ToolResult::error(if self.app_suspended {
+-                "The recording stopped because Rustudio is in the background; bring Rustudio to the foreground and retry"
++                "The recording stopped because Lightstudio is in the background; bring Lightstudio to the foreground and retry"
+             } else {
+                 "The recording didn't finish in time"
+             }),
+@@ -2325,7 +2325,7 @@ impl Editor {
+             Op::BgJson { label, .. } => ToolResult::error(format!("{label} timed out")),
+             Op::Profile { .. } => ToolResult::error("Profile capture timed out"),
+             Op::PixelInspect { .. } => ToolResult::error(if self.app_suspended {
+-                "Pixel inspect timed out because Rustudio is in the background"
++                "Pixel inspect timed out because Lightstudio is in the background"
+             } else {
+                 "Pixel inspect timed out waiting for the viewport frame"
+             }),
+@@ -2405,7 +2405,7 @@ impl Editor {
+ 
+     fn mcp_inspect_pixel(&mut self, a: &J) -> R<Step> {
+         if self.app_suspended {
+-            return Err("Rustudio is in the background; bring it to the foreground and retry".into());
++            return Err("Lightstudio is in the background; bring it to the foreground and retry".into());
+         }
+         let disp = self
+             .game
+diff --git a/src/mcp/mod.rs b/src/mcp/mod.rs
+index ffbea6c..5c93be2 100644
+--- a/src/mcp/mod.rs
++++ b/src/mcp/mod.rs
+@@ -27,6 +27,7 @@
+ mod badges;
+ #[cfg(not(target_arch = "wasm32"))]
+ pub mod bridge;
++mod avatar;
+ mod bee;
+ mod exec;
+ mod import;
+@@ -349,6 +350,10 @@ pub struct Mcp {
+     /// Why the server isn't listening (port taken, …).
+     pub error: Option<String>,
+     pub activity: VecDeque<Activity>,
++    /// Where the AI's avatar is in the 3D view.
++    pub(crate) avatar: avatar::Avatar,
++    /// The log entry of the Assistant tool now running.
++    assistant_step: Option<u64>,
+     pub(crate) pending: Vec<Pending>,
+     /// Calls waiting for the person: (job, activity id, asked at).
+     pub(crate) confirm: VecDeque<(Job, u64, Instant)>,
+@@ -390,6 +395,8 @@ impl Default for Mcp {
+             auth_requests: VecDeque::new(),
+             error: None,
+             activity: VecDeque::new(),
++            avatar: Default::default(),
++            assistant_step: None,
+             pending: Vec::new(),
+             confirm: VecDeque::new(),
+             panel_open: false,
+@@ -756,6 +763,22 @@ impl Mcp {
+         id
+     }
+ 
++    /// Logs a built-in Assistant tool, which doesn't arrive as an MCP job.
++    pub(crate) fn note_call(&mut self, client: &str, tool: &str, args: &J) {
++        self.note_end(true);
++        let (reply, _) = std::sync::mpsc::channel();
++        let job = Job { tool: tool.into(), args: args.clone(), client: client.into(), reply: ReplySink::Channel(reply) };
++        self.assistant_step = Some(self.log_start(&job));
++    }
++
++    pub(crate) fn note_end(&mut self, ok: bool) {
++        let Some(id) = self.assistant_step.take() else { return };
++        if let Some(a) = self.activity.iter_mut().find(|a| a.id == id) {
++            a.ok = Some(ok);
++            a.ms = Some(a.started.elapsed().as_millis());
++        }
++    }
++
+     pub(crate) fn log_end(&mut self, id: u64, r: &ToolResult) {
+         if let Some(a) = self.activity.iter_mut().find(|a| a.id == id) {
+             a.ok = Some(!r.is_error);
+@@ -910,7 +933,16 @@ impl crate::app::Editor {
+ 
+     /// Runs a call (allowed, confirmed).
+     pub(crate) fn mcp_run(&mut self, ctx: &egui::Context, job: Job, act: u64) {
++        // Before the call: a delete leaves nothing to fly to.
++        self.mcp.avatar.aim(&self.game.doc, &job.client, &job.args);
+         let step = self.agent_call(ctx, &job.tool, &job.args);
++        // After it: what moved, and what it says it made.
++        self.mcp.avatar.aim(&self.game.doc, &job.client, &job.args);
++        if let Step::Done(r) = &step {
++            if let Ok(made) = serde_json::from_str::<J>(&r.summary()) {
++                self.mcp.avatar.aim(&self.game.doc, &job.client, &made);
++            }
++        }
+         match step {
+             Step::Done(r) => self.mcp_finish(job.reply, act, r),
+             Step::Wait(op, limit) => self.mcp.pending.push(Pending { reply: job.reply, act, op, deadline: Instant::now() + limit }),
+diff --git a/src/mcp/server.rs b/src/mcp/server.rs
+index 4e28087..de3292f 100644
+--- a/src/mcp/server.rs
++++ b/src/mcp/server.rs
+@@ -390,7 +390,7 @@ pub fn handle_message(msg: &J, info: &J, call: &mut dyn FnMut(&str, J) -> ToolRe
+             let mut r = ok(json!({
+                 "protocolVersion": version,
+                 "capabilities": { "tools": { "listChanged": false } },
+-                "serverInfo": { "name": "rustudio", "title": "Rustudio", "version": env!("CARGO_PKG_VERSION") },
++                "serverInfo": { "name": "rustudio", "title": "Lightstudio", "version": env!("CARGO_PKG_VERSION") },
+                 "instructions": instructions(info),
+             }));
+             r.initialized = Some(client);
+@@ -420,7 +420,7 @@ fn instructions(info: &J) -> String {
+     #[cfg(target_arch = "wasm32")]
+     {
+         return format!(
+-            "This is an open Rustudio Web browser tab (\"{place}\"): Roblox Studio running in the browser. Tools act on it live: \
++            "This is an open Lightstudio Web browser tab (\"{place}\"): Roblox Studio running in the browser. Tools act on it live: \
+              the Explorer tree, properties, scripts, Play / Run and Luau in Play DataModels, Output, 3D viewport screenshots, recordings of motion (record_view), \
+              MicroProfiler captures, and a live Team Create session when one is open. Paths are GetFullName paths (\"Workspace.Map.Door\"). \
+              Use bee_inspect and bee_open for rig animation. Batch poses with bee_edit, measure motion with bee_sample, then bee_seek and screenshot for visual review. Use bee_clip for clip undo, redo and save. Use undo for place edits. On a live Team Create place, writes reach every collaborator; script edits sync \
+@@ -430,7 +430,7 @@ fn instructions(info: &J) -> String {
+     }
+     #[cfg(not(target_arch = "wasm32"))]
+     format!(
+-        "This is one open Rustudio window (pid {}, \"{place}\"): a native Roblox Studio. Tools act on it live: \
++        "This is one open Lightstudio window (pid {}, \"{place}\"): a native Roblox Studio. Tools act on it live: \
+          the Explorer tree, properties, scripts and Luau in the edit DataModel, Play / Run and their DataModels, Output, \
+          screenshots, recordings of the 3D view in motion (record_view), and a live Team Create session when one is open. Paths are GetFullName paths (\"Workspace.Map.Door\"). \
+          Use bee_inspect and bee_open for rig animation. Batch poses with bee_edit, measure motion with bee_sample, then bee_seek and screenshot for visual review. Use bee_clip for clip undo, redo and save. Use undo for place edits. On a live Team Create place, writes reach every collaborator; script edits sync \
+diff --git a/src/mcp/ui.rs b/src/mcp/ui.rs
+index 6f12274..263dcee 100644
+--- a/src/mcp/ui.rs
++++ b/src/mcp/ui.rs
+@@ -570,9 +570,9 @@ impl Editor {
+             .inner_margin(egui::Margin { left: 14, right: 12, top: 4, bottom: 10 })
+             .show(ui, |ui| {
+                 #[cfg(target_arch = "wasm32")]
+-                let title = "Rustudio Web";
++                let title = "Lightstudio Web";
+                 #[cfg(not(target_arch = "wasm32"))]
+-                let title = "Rustudio MCP";
++                let title = "Lightstudio MCP";
+                 ui.add(egui::Label::new(RichText::new(title).strong().size(13.0).color(theme::text())).truncate());
+                 ui.add_space(4.0);
+                 let pill_bg = Color32::from_rgba_unmultiplied(col.r(), col.g(), col.b(), 32);
+@@ -874,7 +874,7 @@ impl Editor {
+             } else if cfg!(any(target_os = "ios", target_os = "android")) {
+                 "Token auth is off — anyone with the URL can control this session."
+             } else {
+-                "Token auth is off — any local app can control Rustudio."
++                "Token auth is off — any local app can control Lightstudio."
+             };
+             warning_banner(ui, msg);
+         }
+@@ -914,9 +914,9 @@ impl Editor {
+             if cfg!(any(target_os = "ios", target_os = "android")) || rustudio_core::rustudio_settings::mobile_ui() {
+                 ui.add_space(10.0);
+                 let hint = if cfg!(target_arch = "wasm32") {
+-                    "Keep Rustudio Web in the foreground while an agent calls tools (iOS pauses background tabs)."
++                    "Keep Lightstudio Web in the foreground while an agent calls tools (iOS pauses background tabs)."
+                 } else {
+-                    "Keep Rustudio in the foreground while an agent calls tools (mobile OSes pause background apps)."
++                    "Keep Lightstudio in the foreground while an agent calls tools (mobile OSes pause background apps)."
+                 };
+                 info_banner(ui, hint);
+             }
+diff --git a/src/part_comments.rs b/src/part_comments.rs
+index 6df750f..16b046f 100644
+--- a/src/part_comments.rs
++++ b/src/part_comments.rs
+@@ -708,7 +708,7 @@ fn base_part_anchor(doc: &Document, part: Ref, local_offset: Option<[f32; 3]>) -
+     Some(xf.pos + Vec3::Y * (half_y + DEFAULT_PIN_LIFT))
+ }
+ 
+-fn subtree_part_bounds(doc: &Document, root: Ref) -> Option<(Vec3, Vec3)> {
++pub(crate) fn subtree_part_bounds(doc: &Document, root: Ref) -> Option<(Vec3, Vec3)> {
+     let mut min = Vec3::splat(f32::INFINITY);
+     let mut max = Vec3::splat(f32::NEG_INFINITY);
+     let mut found = false;
+diff --git a/src/save_to_roblox.rs b/src/save_to_roblox.rs
+index da19251..52c605f 100644
+--- a/src/save_to_roblox.rs
++++ b/src/save_to_roblox.rs
+@@ -1553,7 +1553,7 @@ mod tests {
+             &api,
+             &crate::anim_editor::publish::PublishRequest {
+                 title: "rustudio_live_anim".into(),
+-                description: "Live test animation from Rustudio".into(),
++                description: "Live test animation from Lightstudio".into(),
+                 group_id: None,
+                 overwrite_asset_id: None,
+                 universe_id: None,
+@@ -1566,7 +1566,7 @@ mod tests {
+             &api,
+             &crate::anim_editor::publish::PublishRequest {
+                 title: "rustudio_live_anim".into(),
+-                description: "Live test animation v2 from Rustudio".into(),
++                description: "Live test animation v2 from Lightstudio".into(),
+                 group_id: None,
+                 overwrite_asset_id: Some(anim_created.asset_id),
+                 universe_id: None,
+@@ -1587,7 +1587,7 @@ mod tests {
+             &UploadJob {
+                 kind: SaveAssetKind::Model,
+                 title: "rustudio_live_model".into(),
+-                description: "Live test model from Rustudio".into(),
++                description: "Live test model from Lightstudio".into(),
+                 group_id: None,
+                 overwrite_asset_id: None,
+                 rbxm_bytes: model_bytes.clone(),
+@@ -1600,7 +1600,7 @@ mod tests {
+             &UploadJob {
+                 kind: SaveAssetKind::Model,
+                 title: "rustudio_live_model".into(),
+-                description: "Live test model v2 from Rustudio".into(),
++                description: "Live test model v2 from Lightstudio".into(),
+                 group_id: None,
+                 overwrite_asset_id: Some(model_created.asset_id),
+                 rbxm_bytes: model_bytes,
+diff --git a/src/setup_screen.rs b/src/setup_screen.rs
+index 1a59e67..c25c2be 100644
+--- a/src/setup_screen.rs
++++ b/src/setup_screen.rs
+@@ -710,7 +710,7 @@ impl Editor {
+             ui.vertical_centered(|ui| {
+                 ui.add_space(2.0);
+                 ui.label(
+-                    RichText::new("Quick 6-digit code in your browser — no password typed in Rustudio.")
++                    RichText::new("Quick 6-digit code in your browser — no password typed in Lightstudio.")
+                         .size(11.5)
+                         .color(theme::text_dim()),
+                 );
+diff --git a/src/start_page.rs b/src/start_page.rs
+index b65d16e..015443f 100644
+--- a/src/start_page.rs
++++ b/src/start_page.rs
+@@ -1289,7 +1289,7 @@ impl Editor {
+             S,
+             I("Send Debug Report…", "", "debug_report"),
+             I("Debug Logging", "", "debug_logging"),
+-            I("About Rustudio", "", "about"),
++            I("About Lightstudio", "", "about"),
+         ];
+ 
+         let mut chosen = None;
+@@ -1308,7 +1308,7 @@ impl Editor {
+                 chosen = Some("exit".into());
+             }
+             if !crate::editor_chrome::native_frame() {
+-                crate::window_chrome::caption(ui, rect, "Rustudio");
++                crate::window_chrome::caption(ui, rect, "Lightstudio");
+             }
+         });
+         match chosen.as_deref() {
+@@ -1475,7 +1475,7 @@ impl Editor {
+             ui.spacing_mut().item_spacing.x = 8.0;
+             ui.add_space(10.0);
+             crate::icons::logo(ui, 40.0);
+-            ui.label(RichText::new("Rustudio").size(22.0).strong().color(theme::text()));
++            ui.label(RichText::new("Lightstudio").size(22.0).strong().color(theme::text()));
+         });
+         ui.add_space(11.0);
+         let btn_h = if touch { 38.0 } else { 34.0 };
+@@ -1674,7 +1674,7 @@ impl Editor {
+             let welcome = self.game.account.profile()
+                 .filter(|p| self.game.account.signed_in() && !p.name.is_empty())
+                 .map(|p| format!("Welcome, {}", p.name))
+-                .unwrap_or_else(|| "Welcome to Rustudio".to_owned());
++                .unwrap_or_else(|| "Welcome to Lightstudio".to_owned());
+             let reserve = if !hidden_sections.is_empty() {
+                 370.0
+             } else if customized {
+diff --git a/src/studio_actions.rs b/src/studio_actions.rs
+index cfe6e98..1d25b66 100644
+--- a/src/studio_actions.rs
++++ b/src/studio_actions.rs
+@@ -1574,14 +1574,14 @@ impl Editor {
+         if self.start.visible {
+             if let Some(j) = self.cloud.join.as_ref().filter(|j| j.error.is_none()) {
+                 let target = if j.name.is_empty() { format!("Place {}", j.place) } else { j.name.clone() };
+-                return format!("Opening {target}… - Rustudio");
++                return format!("Opening {target}… - Lightstudio");
+             }
+-            return "Rustudio".into();
++            return "Lightstudio".into();
+         }
+         let doc = &self.game.doc;
+         let name = if doc.title.is_empty() { "Untitled" } else { &doc.title };
+         let dirty = if doc.dirty() { "• " } else { "" };
+-        format!("{dirty}{name}{details} - Rustudio")
++        format!("{dirty}{name}{details} - Lightstudio")
+     }
+ 
+     /// The menu bar: Studio's menus in Studio's order.
+diff --git a/src/ugc/auto_setup.rs b/src/ugc/auto_setup.rs
+index e861aff..8df8f0e 100644
+--- a/src/ugc/auto_setup.rs
++++ b/src/ugc/auto_setup.rs
+@@ -916,10 +916,10 @@ impl Panel {
+                     ui.selectable_value(&mut o.avatar, name, name);
+                 }
+             });
+-            ui.checkbox(&mut o.client_import, "Import and upload GLB in Rustudio")
++            ui.checkbox(&mut o.client_import, "Import and upload GLB in Lightstudio")
+                 .on_hover_text("Download the generated GLB and upload it as a Roblox model instead of having the Auto Setup server create the model.");
+             if o.client_import {
+-                ui.label("Rustudio will upload the generated model, meshes and textures to Roblox before insertion. This does not list them on Marketplace.");
++                ui.label("Lightstudio will upload the generated model, meshes and textures to Roblox before insertion. This does not list them on Marketplace.");
+             }
+             ui.checkbox(&mut o.reduce, "Reduce triangle count");
+             ui.checkbox(&mut o.extra_joints, "Additional R15 joints");
+diff --git a/src/ugc/generate.rs b/src/ugc/generate.rs
+index 36da439..6a17b54 100644
+--- a/src/ugc/generate.rs
++++ b/src/ugc/generate.rs
+@@ -39,7 +39,7 @@ fn templates() -> Result<&'static Templates, String> {
+             .read_to_vec()
+             .map_err(|e| e.to_string())?;
+         if !verified(&b) {
+-            return Err("Roblox changed the cage template. Check for a Rustudio update.".into());
++            return Err("Roblox changed the cage template. Check for a Lightstudio update.".into());
+         }
+         let _ = crate::autosave::atomic_write_file(&path, &b);
+         b
+diff --git a/src/ugc/marketplace.rs b/src/ugc/marketplace.rs
+index 2f4dd9a..8edcaed 100644
+--- a/src/ugc/marketplace.rs
++++ b/src/ugc/marketplace.rs
+@@ -513,7 +513,7 @@ impl Review {
+             ui.horizontal(|ui| {
+                 ui.spinner();
+                 ui.label(if self.sent {
+-                    "Submitting to Roblox… Keep Rustudio open."
++                    "Submitting to Roblox… Keep Lightstudio open."
+                 } else {
+                     "Checking the upload fee…"
+                 });
+diff --git a/src/ugc/ui.rs b/src/ugc/ui.rs
+index 75768b4..e0ae0d5 100644
+--- a/src/ugc/ui.rs
++++ b/src/ugc/ui.rs
+@@ -345,7 +345,7 @@ impl Studio {
+             #[cfg(not(target_arch = "wasm32"))]
+             ui.weak("Check deformation on an equipped R15 rig. Generation downloads the Roblox template once.");
+             #[cfg(target_arch = "wasm32")]
+-            ui.weak("Check deformation on an equipped R15 rig. Automatic cage generation is available in desktop Rustudio.");
++            ui.weak("Check deformation on an equipped R15 rig. Automatic cage generation is available in desktop Lightstudio.");
+         }
+         if *fit != before {
+             if preview_changed(fit, &before) {
+@@ -635,7 +635,7 @@ impl Studio {
+             #[cfg(not(target_arch = "wasm32"))]
+             ui.label("Roblox validates each submission. Review the creator and fee before uploading. Selling an approved item is a separate step.");
+             #[cfg(target_arch = "wasm32")]
+-            ui.label("Export an RBXM or bundle here. Direct Marketplace submission is available in desktop Rustudio.");
++            ui.label("Export an RBXM or bundle here. Direct Marketplace submission is available in desktop Lightstudio.");
+             ui.hyperlink_to(
+                 "Marketplace publishing guide",
+                 "https://create.roblox.com/docs/marketplace/publish-to-marketplace",
+@@ -750,7 +750,7 @@ fn setup_ui(ui: &mut Ui, plugin: bool, _state: &mut Studio) -> Option<Action> {
+     }
+     #[cfg(target_arch = "wasm32")]
+     {
+-        ui.weak("Roblox Auto Setup, automatic cage generation, and local facial rigging are available in desktop Rustudio.");
++        ui.weak("Roblox Auto Setup, automatic cage generation, and local facial rigging are available in desktop Lightstudio.");
+         ui.separator();
+     }
+     ui.horizontal_wrapped(|ui| {
+diff --git a/src/update.rs b/src/update.rs
+index dffd6a4..ec381db 100644
+--- a/src/update.rs
++++ b/src/update.rs
+@@ -228,7 +228,7 @@ impl Updater {
+                         // Header: logo, title and subtitle, close.
+                         let (title, subtitle) = match &stage {
+                             Stage::Checking { .. } => ("Checking for updates…".to_string(), format!("Current version {ours}")),
+-                            Stage::UpToDate(_) => ("You're up to date".to_string(), format!("Rustudio {ours} is the latest build.")),
++                            Stage::UpToDate(_) => ("You're up to date".to_string(), format!("Lightstudio {ours} is the latest build.")),
+                             Stage::Available(r) => {
+                                 let sub = if r.version_code > 0 && r.version == ours {
+                                     format!("{ours} (build {})", r.version_code)
+diff --git a/src/viewport.rs b/src/viewport.rs
+index ccc4f2a..702e95b 100644
+--- a/src/viewport.rs
++++ b/src/viewport.rs
+@@ -2527,7 +2527,9 @@ impl Editor {
+ 
+ impl Editor {
+     pub fn viewport_ui(&mut self, ui: &mut egui::Ui) {
++        let own_camera = self.ai_view_begin(ui.ctx());
+         self.viewport_ui_inner(ui, false);
++        self.ai_view_end(own_camera);
+     }
+ 
+     pub(crate) fn immersive_viewport_ui(&mut self, ui: &mut egui::Ui) {
+@@ -4696,6 +4698,7 @@ impl Editor {
+                 self.select(vec![clicked_ref]);
+             }
+             self.flush_annotation_rpcs();
++            self.draw_ai_avatar(ui, rect);
+         }
+         if !self.clean_view {
+             self.draw_drag_hotkeys(&painter, rect);
+diff --git a/src/wasm_stubs.rs b/src/wasm_stubs.rs
+index 702c6e8..b110ee2 100644
+--- a/src/wasm_stubs.rs
++++ b/src/wasm_stubs.rs
+@@ -878,7 +878,7 @@ impl Editor {
+                 );
+                 ui.add_space(6.0);
+                 ui.label(
+-                    "Joining a live Team Create session from Rustudio Web runs RUPP + QUIC v1 + \
++                    "Joining a live Team Create session from Lightstudio Web runs RUPP + QUIC v1 + \
+                      TLS 1.3 directly in your browser over the local WebSocket-to-UDP relay. \
+                      Using an unofficial client may risk account moderation or sync issues \
+                      compared to opening a local copy.",
+diff --git a/tools/android/AndroidManifest.xml b/tools/android/AndroidManifest.xml
+index b65b1e6..690748f 100644
+--- a/tools/android/AndroidManifest.xml
++++ b/tools/android/AndroidManifest.xml
+@@ -25,7 +25,7 @@
+     <uses-feature android:name="android.hardware.microphone" android:required="false" />
+ 
+     <application
+-        android:label="Rustudio"
++        android:label="Lightstudio"
+         android:icon="@mipmap/ic_launcher"
+         android:roundIcon="@mipmap/ic_launcher"
+         android:hasCode="true"
+@@ -39,7 +39,7 @@
+ 
+         <activity
+             android:name="io.github.rippelz.rustudio.RustudioActivity"
+-            android:label="Rustudio"
++            android:label="Lightstudio"
+             android:exported="true"
+             android:launchMode="singleTask"
+             android:screenOrientation="fullUser"
+@@ -97,7 +97,7 @@
+             android:foregroundServiceType="specialUse">
+             <property
+                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+-                android:value="Keeps the active Rustudio 3D editor session, unsaved place state, and Team Create connection alive while switching between apps." />
++                android:value="Keeps the active Lightstudio 3D editor session, unsaved place state, and Team Create connection alive while switching between apps." />
+         </service>
+     </application>
+ </manifest>
+diff --git a/tools/android/java/io/github/rippelz/rustudio/DeviceDiscovery.java b/tools/android/java/io/github/rippelz/rustudio/DeviceDiscovery.java
+index 94e31af..5a6f1ed 100644
+--- a/tools/android/java/io/github/rippelz/rustudio/DeviceDiscovery.java
++++ b/tools/android/java/io/github/rippelz/rustudio/DeviceDiscovery.java
+@@ -116,7 +116,7 @@ final class DeviceDiscovery {
+                 return;
+             }
+             NsdServiceInfo info = new NsdServiceInfo();
+-            info.setServiceName("Rustudio-" + UUID.randomUUID().toString().substring(0, 8));
++            info.setServiceName("Lightstudio-" + UUID.randomUUID().toString().substring(0, 8));
+             info.setServiceType("_rustudio-join._udp");
+             info.setPort(port);
+             info.setAttribute("target", target);
+diff --git a/tools/android/java/io/github/rippelz/rustudio/KeepAliveService.java b/tools/android/java/io/github/rippelz/rustudio/KeepAliveService.java
+index 5ed7a99..f3d6f02 100644
+--- a/tools/android/java/io/github/rippelz/rustudio/KeepAliveService.java
++++ b/tools/android/java/io/github/rippelz/rustudio/KeepAliveService.java
+@@ -115,7 +115,7 @@ public class KeepAliveService extends Service {
+             "Active Editor Session",
+             NotificationManager.IMPORTANCE_LOW
+         );
+-        ch.setDescription("Keeps Rustudio alive in the background while you switch apps.");
++        ch.setDescription("Keeps Lightstudio alive in the background while you switch apps.");
+         ch.setShowBadge(false);
+         ch.setSound(null, null);
+         ch.enableVibration(false);
+@@ -148,7 +148,7 @@ public class KeepAliveService extends Service {
+         if (icon != 0) {
+             b.setSmallIcon(icon);
+         }
+-        b.setContentTitle("Rustudio session active")
++        b.setContentTitle("Lightstudio session active")
+             .setContentText("Keeping your project alive in the background. Tap to return.")
+             .setContentIntent(resumePi)
+             .setOngoing(true)
+diff --git a/tools/android/java/io/github/rippelz/rustudio/RustudioActivity.java b/tools/android/java/io/github/rippelz/rustudio/RustudioActivity.java
+index a2fbb37..2cfa6ff 100644
+--- a/tools/android/java/io/github/rippelz/rustudio/RustudioActivity.java
++++ b/tools/android/java/io/github/rippelz/rustudio/RustudioActivity.java
+@@ -550,7 +550,7 @@ public class RustudioActivity extends NativeActivity {
+                         || desc.hasMimeType(ClipDescription.MIMETYPE_TEXT_HTML)
+                         || desc.hasMimeType("text/*");
+                     long sinceSelf = android.os.SystemClock.uptimeMillis() - lastSelfClipboardSetUptimeMs;
+-                    boolean recentSelf = sinceSelf >= 0L && sinceSelf < 500L && "Rustudio".equals(desc.getLabel());
++                    boolean recentSelf = sinceSelf >= 0L && sinceSelf < 500L && "Lightstudio".equals(desc.getLabel());
+                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                         long ts = desc.getTimestamp();
+                         if (ts != lastClipboardTimestamp) {
+@@ -2155,7 +2155,7 @@ public class RustudioActivity extends NativeActivity {
+             try {
+                 ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+                 if (cm != null) {
+-                    cm.setPrimaryClip(ClipData.newPlainText("Rustudio", normalized));
++                    cm.setPrimaryClip(ClipData.newPlainText("Lightstudio", normalized));
+                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                         ClipDescription desc = cm.getPrimaryClipDescription();
+                         if (desc != null) {
+@@ -2284,7 +2284,7 @@ public class RustudioActivity extends NativeActivity {
+         runOnUiThread(() -> {
+             try {
+                 new AlertDialog.Builder(this)
+-                    .setTitle(title != null ? title : "Rustudio")
++                    .setTitle(title != null ? title : "Lightstudio")
+                     .setMessage(body != null ? body : "")
+                     .setPositiveButton("OK", null)
+                     .show();
+@@ -3152,7 +3152,7 @@ public class RustudioActivity extends NativeActivity {
+                         return;
+                     } catch (Exception second) {
+                         Log.w(TAG, "ACTION_VIEW on DocumentsProvider root failed", second);
+-                        result[0] = "ERR:Open the Files app and choose Rustudio to browse this folder";
++                        result[0] = "ERR:Open the Files app and choose Lightstudio to browse this folder";
+                     }
+                 } else {
+                     Intent viewFile = new Intent(Intent.ACTION_VIEW, docUri);
+@@ -3198,7 +3198,7 @@ public class RustudioActivity extends NativeActivity {
+             return "";
+         }
+         ContentResolver resolver = getContentResolver();
+-        String relDir = Environment.DIRECTORY_PICTURES + File.separator + "Rustudio";
++        String relDir = Environment.DIRECTORY_PICTURES + File.separator + "Lightstudio";
+         ContentValues values = new ContentValues();
+         values.put(MediaStore.Images.Media.DISPLAY_NAME, src.getName());
+         values.put(MediaStore.Images.Media.MIME_TYPE, "image/png");
+@@ -3226,7 +3226,7 @@ public class RustudioActivity extends NativeActivity {
+             ContentValues done = new ContentValues();
+             done.put(MediaStore.Images.Media.IS_PENDING, 0);
+             resolver.update(itemUri, done, null, null);
+-            return "Pictures/Rustudio/" + src.getName();
++            return "Pictures/Lightstudio/" + src.getName();
+         } catch (Exception e) {
+             Log.w(TAG, "saveScreenshotToGallery failed", e);
+             if (itemUri != null) {
+diff --git a/tools/android/java/io/github/rippelz/rustudio/RustudioDocumentsProvider.java b/tools/android/java/io/github/rippelz/rustudio/RustudioDocumentsProvider.java
+index 2b85528..c5f403c 100644
+--- a/tools/android/java/io/github/rippelz/rustudio/RustudioDocumentsProvider.java
++++ b/tools/android/java/io/github/rippelz/rustudio/RustudioDocumentsProvider.java
+@@ -225,7 +225,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
+         MatrixCursor.RowBuilder row = result.newRow();
+         row.add(Root.COLUMN_ROOT_ID, ROOT_ID);
+         row.add(Root.COLUMN_DOCUMENT_ID, ROOT_DOCUMENT_ID);
+-        row.add(Root.COLUMN_TITLE, "Rustudio");
++        row.add(Root.COLUMN_TITLE, "Lightstudio");
+         row.add(Root.COLUMN_SUMMARY, "Addons, Plugins, AutoSaves, Logs");
+         row.add(Root.COLUMN_MIME_TYPES, "*/*");
+         row.add(
+@@ -249,7 +249,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
+             MatrixCursor.RowBuilder row = result.newRow();
+             row.add(Document.COLUMN_DOCUMENT_ID, ROOT_DOCUMENT_ID);
+             row.add(Document.COLUMN_MIME_TYPE, Document.MIME_TYPE_DIR);
+-            row.add(Document.COLUMN_DISPLAY_NAME, "Rustudio");
++            row.add(Document.COLUMN_DISPLAY_NAME, "Lightstudio");
+             row.add(Document.COLUMN_LAST_MODIFIED, System.currentTimeMillis());
+             row.add(Document.COLUMN_FLAGS, 0);
+             row.add(Document.COLUMN_SIZE, 0L);
+@@ -365,7 +365,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
+         String displayName
+     ) throws FileNotFoundException {
+         if (ROOT_DOCUMENT_ID.equals(parentDocumentId)) {
+-            throw new FileNotFoundException("Cannot create items directly in Rustudio root");
++            throw new FileNotFoundException("Cannot create items directly in Lightstudio root");
+         }
+         File parent = resolveFile(parentDocumentId);
+         if (!parent.isDirectory()) {
+@@ -397,7 +397,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
+     @Override
+     public void deleteDocument(String documentId) throws FileNotFoundException {
+         if (ROOT_DOCUMENT_ID.equals(documentId) || findSection(documentId) != null) {
+-            throw new FileNotFoundException("Cannot delete top-level Rustudio folder: " + documentId);
++            throw new FileNotFoundException("Cannot delete top-level Lightstudio folder: " + documentId);
+         }
+         File target = resolveFile(documentId);
+         if (!target.exists()) {
+@@ -417,7 +417,7 @@ public class RustudioDocumentsProvider extends DocumentsProvider {
+     @Override
+     public String renameDocument(String documentId, String displayName) throws FileNotFoundException {
+         if (ROOT_DOCUMENT_ID.equals(documentId) || findSection(documentId) != null) {
+-            throw new FileNotFoundException("Cannot rename top-level Rustudio folder: " + documentId);
++            throw new FileNotFoundException("Cannot rename top-level Lightstudio folder: " + documentId);
+         }
+         String cleanName = sanitizeName(displayName);
+         if (cleanName == null) {
+diff --git a/tools/make-vi-font.py b/tools/make-vi-font.py
+new file mode 100644
+index 0000000..a01c130
+--- /dev/null
++++ b/tools/make-vi-font.py
+@@ -0,0 +1,100 @@
++#!/usr/bin/env python3
++"""Adds the Vietnamese letters Monocraft lacks (OFL-1.1, no reserved name).
++
++Usage: python3 -I tools/make-vi-font.py Monocraft.ttf assets/monocraft/MonocraftVI.ttf
++"""
++import sys
++import unicodedata
++
++from fontTools.pens.boundsPen import BoundsPen
++from fontTools.pens.ttGlyphPen import TTGlyphPen
++from fontTools.ttLib import TTFont
++
++PX = 120  # one Monocraft pixel in font units
++# Marks as (column, row) pixels; row 0 is the mark's lowest row.
++ABOVE = {
++    "\u0300": [(1, 1), (2, 0)],  # grave
++    "\u0301": [(3, 1), (2, 0)],  # acute
++    "\u0302": [(2, 1), (1, 0), (3, 0)],  # circumflex
++    "\u0303": [(0, 0), (1, 1), (2, 1), (3, 0), (4, 1)],  # tilde
++    "\u0306": [(0, 1), (4, 1), (1, 0), (2, 0), (3, 0)],  # breve
++    "\u0309": [(1, 1), (2, 1), (2, 0)],  # hook above
++}
++# A tone beside a circumflex or breve, so two marks don't overrun the line above.
++BESIDE = {"\u0300": [(4, 2), (5, 1)], "\u0301": [(5, 2), (4, 1)], "\u0309": [(4, 2), (5, 2), (5, 1)]}
++VOWELS = "aăâeêioôơuưy"
++TONES = ["", "\u0300", "\u0301", "\u0303", "\u0309", "\u0323"]
++LETTERS = [unicodedata.normalize("NFC", v + t) for v in VOWELS for t in TONES]
++LETTERS = [c for l in LETTERS for c in (l, l.upper())] + ["đ", "Đ"]
++
++
++def main(src, out):
++    font = TTFont(src)
++    cmap, glyphs, hmtx = font.getBestCmap(), font.getGlyphSet(), font["hmtx"]
++    added = {}
++
++    def top_row(name):
++        pen = BoundsPen(glyphs)
++        glyphs[name].draw(pen)
++        return round(pen.bounds[3] / PX) - 1
++
++    for ch in LETTERS:
++        if ord(ch) in cmap:
++            continue
++        if ch in "đĐ":
++            base = "d" if ch == "đ" else "D"
++            marks = []
++            pixels = [(c, 5) for c in (3, 4, 5)] if ch == "đ" else [(c, 3) for c in (-1, 0, 1, 2)]
++        else:
++            base, *marks = unicodedata.normalize("NFD", ch)
++            pixels = []
++        if base == "i" and any(m in ABOVE for m in marks) and 0x131 in cmap:
++            base = "\u0131"
++        name = cmap[ord(base)]
++        top = top_row(name)
++        height = top  # highest row used so far
++        shaped = False  # a circumflex or breve is already on top
++        # Horn and dot first, then shape marks, then tones.
++        for m in sorted(marks, key=lambda m: (m not in "\u031b\u0323", m not in "\u0302\u0306")):
++            if m == "\u031b":
++                pixels += [(5, top), (5, top + 1)]
++            elif m == "\u0323":
++                pixels.append((2, -2))
++            elif shaped and m in BESIDE:
++                pixels += [(c, top + 1 + r) for c, r in BESIDE[m]]
++            else:
++                pixels += [(c, height + 2 + r) for c, r in ABOVE[m]]
++                height += 2 + max(r for _, r in ABOVE[m])
++                shaped = m in "\u0302\u0306"
++        pen = TTGlyphPen(glyphs)
++        glyphs[name].draw(pen)
++        for col, row in pixels:
++            x, y = col * PX, row * PX
++            pen.moveTo((x, y))
++            pen.lineTo((x, y + PX))
++            pen.lineTo((x + PX, y + PX))
++            pen.lineTo((x + PX, y))
++            pen.closePath()
++        added[ord(ch)] = (f"vi{ord(ch):04X}", pen.glyph(), hmtx[name][0])
++
++    glyf = font["glyf"]
++    for code, (name, glyph, width) in added.items():
++        glyf[name] = glyph
++        glyph.recalcBounds(glyf)
++        hmtx[name] = (width, getattr(glyph, "xMin", 0))
++        for table in font["cmap"].tables:
++            if table.isUnicode():
++                table.cmap[code] = name
++    # 85% size: Monocraft is much wider than Builder Sans. Done here because
++    # egui's glyph_width ignores FontTweak::scale, which skews layouts.
++    font["head"].unitsPerEm = round(font["head"].unitsPerEm / 0.85)
++    font["post"].formatType = 3.0
++    font.save(out)
++    have = TTFont(out).getBestCmap()
++    missing = [c for c in LETTERS if ord(c) not in have]
++    assert not missing, missing
++    print(f"added {len(added)} glyphs")
++
++
++if __name__ == "__main__":
++    main(*sys.argv[1:3])
